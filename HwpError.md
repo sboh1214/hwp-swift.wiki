@@ -10,12 +10,6 @@ public enum HwpError
 
 ## Enumeration Cases
 
-### `invalidReport`
-
-``` swift
-case invalidReport(report:​ HwpReportable)
-```
-
 ### `invalidFilePath`
 
 ``` swift
@@ -26,6 +20,36 @@ case invalidFilePath(path:​ String)
 
 ``` swift
 case streamDoesNotExist(name:​ HwpStreamName)
+```
+
+### `streamDecompressFailed`
+
+``` swift
+case streamDecompressFailed(name:​ HwpStreamName)
+```
+
+### `invalidDataForString`
+
+``` swift
+case invalidDataForString(data:​ Data, name:​ String)
+```
+
+### `recordDoesNotExist`
+
+``` swift
+case recordDoesNotExist(tag:​ UInt32)
+```
+
+### `invalidFileHeaderSignature`
+
+``` swift
+case invalidFileHeaderSignature(signature:​ String)
+```
+
+### `unidentifiedTag`
+
+``` swift
+case unidentifiedTag(tagId:​ UInt32)
 ```
 
 ## Properties

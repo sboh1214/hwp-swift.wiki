@@ -1,5 +1,33 @@
 # HwpFile
 
 ``` swift
-public struct HwpFile
+public class HwpFile
+```
+
+## Initializers
+
+### `init(filePath:​)`
+
+``` swift
+public init(filePath:​ String) throws
+```
+
+## Properties
+
+### `fileHeader`
+
+``` swift
+let fileHeader:​ HwpFileHeader
+```
+
+### `docInfo`
+
+``` swift
+let docInfo:​ HwpDocInfo
+```
+
+### `previewText`
+
+``` swift
+let previewText:​ HwpPreviewText
 ```

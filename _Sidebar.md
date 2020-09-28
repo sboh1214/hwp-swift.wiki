@@ -1,16 +1,16 @@
 <details>
 <summary>Types</summary>
 
+  - [HwpBinaryData](./HwpBinaryData)
+  - [HwpCaratLocation](./HwpCaratLocation)
+  - [HwpDocInfo](./HwpDocInfo)
+  - [HwpDocumentProperties](./HwpDocumentProperties)
   - [HwpError](./HwpError)
   - [HwpFile](./HwpFile)
+  - [HwpFileHeader](./HwpFileHeader)
+  - [HwpPreviewText](./HwpPreviewText)
+  - [HwpStartingIndex](./HwpStartingIndex)
   - [HwpStreamName](./HwpStreamName)
-  - [HwpWarning](./HwpWarning)
-
-</details>
-
-<details>
-<summary>Protocols</summary>
-
-  - [HwpReportable](./HwpReportable)
+  - [HwpVersion](./HwpVersion)
 
 </details>

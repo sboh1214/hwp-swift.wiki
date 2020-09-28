@@ -16,6 +16,12 @@ public enum HwpStreamName
 case fileHeader
 ```
 
+### `docInfo`
+
+``` swift
+case docInfo
+```
+
 ### `summary`
 
 ``` swift
@@ -26,4 +32,10 @@ case summary
 
 ``` swift
 case previewText
+```
+
+### `previewImage`
+
+``` swift
+case previewImage
 ```
