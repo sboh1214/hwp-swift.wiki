@@ -1,7 +1,7 @@
 # HwpDocumentProperties
 
 ``` swift
-public struct HwpDocumentProperties:​ HwpData
+public struct HwpDocumentProperties: HwpData
 ```
 
 ## Inheritance
@@ -13,17 +13,17 @@ public struct HwpDocumentProperties:​ HwpData
 ### `sectionSize`
 
 ``` swift
-let sectionSize:​ UInt16
+let sectionSize: UInt16
 ```
 
 ### `startingIndex`
 
 ``` swift
-let startingIndex:​ HwpStartingIndex
+let startingIndex: HwpStartingIndex
 ```
 
 ### `caratLocation`
 
 ``` swift
-let caratLocation:​ HwpCaratLocation
+let caratLocation: HwpCaratLocation
 ```

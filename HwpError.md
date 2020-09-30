@@ -13,43 +13,43 @@ public enum HwpError
 ### `invalidFilePath`
 
 ``` swift
-case invalidFilePath(path:​ String)
+case invalidFilePath(path: String)
 ```
 
 ### `streamDoesNotExist`
 
 ``` swift
-case streamDoesNotExist(name:​ HwpStreamName)
+case streamDoesNotExist(name: HwpStreamName)
 ```
 
 ### `streamDecompressFailed`
 
 ``` swift
-case streamDecompressFailed(name:​ HwpStreamName)
+case streamDecompressFailed(name: HwpStreamName)
 ```
 
 ### `invalidDataForString`
 
 ``` swift
-case invalidDataForString(data:​ Data, name:​ String)
+case invalidDataForString(data: Data, name: String)
 ```
 
 ### `recordDoesNotExist`
 
 ``` swift
-case recordDoesNotExist(tag:​ UInt32)
+case recordDoesNotExist(tag: UInt32)
 ```
 
 ### `invalidFileHeaderSignature`
 
 ``` swift
-case invalidFileHeaderSignature(signature:​ String)
+case invalidFileHeaderSignature(signature: String)
 ```
 
 ### `unidentifiedTag`
 
 ``` swift
-case unidentifiedTag(tagId:​ UInt32)
+case unidentifiedTag(tagId: UInt32)
 ```
 
 ## Properties
@@ -57,5 +57,5 @@ case unidentifiedTag(tagId:​ UInt32)
 ### `description`
 
 ``` swift
-var description:​ String
+var description: String
 ```

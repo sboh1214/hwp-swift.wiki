@@ -1,7 +1,7 @@
 # HwpCaratLocation
 
 ``` swift
-public struct HwpCaratLocation:​ HwpData
+public struct HwpCaratLocation: HwpData
 ```
 
 ## Inheritance

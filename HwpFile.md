@@ -6,10 +6,10 @@ public class HwpFile
 
 ## Initializers
 
-### `init(filePath:​)`
+### `init(filePath:)`
 
 ``` swift
-public init(filePath:​ String) throws
+public init(filePath: String) throws
 ```
 
 ## Properties
@@ -17,17 +17,17 @@ public init(filePath:​ String) throws
 ### `fileHeader`
 
 ``` swift
-let fileHeader:​ HwpFileHeader
+let fileHeader: HwpFileHeader
 ```
 
 ### `docInfo`
 
 ``` swift
-let docInfo:​ HwpDocInfo
+let docInfo: HwpDocInfo
 ```
 
 ### `previewText`
 
 ``` swift
-let previewText:​ HwpPreviewText
+let previewText: HwpPreviewText
 ```
