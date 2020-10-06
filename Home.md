@@ -2,6 +2,7 @@
 
   - [HwpBorderType](./HwpBorderType):
     테두리선 종류
+  - [HwpCharType](./HwpCharType)
   - [HwpStreamName](./HwpStreamName)
   - [HwpError](./HwpError)
   - [HwpFile](./HwpFile)
@@ -18,6 +19,22 @@
     문단 모양
   - [HwpVersion](./HwpVersion):
     파일 버전. 0xMMnnPPrr의 형태(예 5.0.3.0)
+  - [HwpChar](./HwpChar)
+  - [HwpCtrlHeader](./HwpCtrlHeader):
+    컨트롤 헤더
+  - [HwpListHeader](./HwpListHeader):
+    문단 리스트 헤더
+  - [HwpParaCharShape](./HwpParaCharShape):
+    문단의 글자 모양
+  - [HwpParaHeader](./HwpParaHeader):
+    문단 헤더
+  - [HwpParaLineSeg](./HwpParaLineSeg):
+    문단의 레이아웃
+  - [HwpParaRangeTag](./HwpParaRangeTag):
+    문단의 영역 태그
+  - [HwpParaText](./HwpParaText):
+    문단의 텍스트
+  - [HwpParagraph](./HwpParagraph)
   - [HwpBinaryData](./HwpBinaryData):
     바이너리 데이터
   - [HwpDocInfo](./HwpDocInfo):
@@ -26,6 +43,8 @@
     파일 인식 정보
   - [HwpPreviewText](./HwpPreviewText):
     미리보기 텍스트
+  - [HwpSection](./HwpSection):
+    본문
   - [HwpColor](./HwpColor)
 
 # Global Typealiases

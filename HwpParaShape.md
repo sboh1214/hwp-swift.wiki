@@ -131,7 +131,7 @@ let borderSpacingBottom: Int16
 속성 2(표 40 참조) (5.0.1.7 버전 이상)
 
 ``` swift
-var property2: UInt32? = nil
+var property2: UInt32?
 ```
 
 ### `property3`
@@ -139,7 +139,7 @@ var property2: UInt32? = nil
 속성 3(표 41 참조) (5.0.2.5 버전 이상)
 
 ``` swift
-var property3: UInt32? = nil
+var property3: UInt32?
 ```
 
 ### `lineSpacing2`
@@ -147,5 +147,5 @@ var property3: UInt32? = nil
 줄 간격(5.0.2.5 버전 이상)
 
 ``` swift
-var lineSpacing2: UInt32? = nil
+var lineSpacing2: UInt32?
 ```

@@ -1,0 +1,31 @@
+# HwpListHeader
+
+문단 리스트 헤더
+
+``` swift
+public struct HwpListHeader: HwpData
+```
+
+Tag ID : HWPTAG\_LIST\_HEADER
+
+## Inheritance
+
+`HwpData`
+
+## Properties
+
+### `paragraphCount`
+
+문단 수
+
+``` swift
+let paragraphCount: Int32
+```
+
+한글문서에선 Int16으로 되어있으나 대부분의 경우 Int32 으로 읽어야 문제가 없다
+
+### `property`
+
+``` swift
+let property: UInt32
+```

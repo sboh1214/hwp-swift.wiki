@@ -22,6 +22,12 @@ case fileHeader
 case docInfo
 ```
 
+### `bodyText`
+
+``` swift
+case bodyText
+```
+
 ### `summary`
 
 ``` swift

@@ -31,3 +31,9 @@ let docInfo: HwpDocInfo
 ``` swift
 let previewText: HwpPreviewText
 ```
+
+### `sectionArray`
+
+``` swift
+let sectionArray: [HwpSection]
+```

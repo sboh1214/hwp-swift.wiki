@@ -1,0 +1,43 @@
+# HwpParaRangeTag
+
+문단의 영역 태그
+
+``` swift
+public struct HwpParaRangeTag: HwpData
+```
+
+range tag 정보를 정보 수만큼 읽어 온다. range tag는 텍스트의 일정 영역을 마킹하는 용도로 사용되며,
+글자 모양과는 달리 각 영역은 서로 겹칠 수 있다.(형광펜, 교정 부호 등)
+Tag ID : HWPTAG\_PARA\_RANGE\_TAG
+
+## Inheritance
+
+`HwpData`
+
+## Properties
+
+### `start`
+
+영역 시작
+
+``` swift
+let start: UInt32
+```
+
+### `end`
+
+영역 끝
+
+``` swift
+let end: UInt32
+```
+
+### `tag`
+
+태그(종류 + 데이터)
+
+``` swift
+let tag: UInt32
+```
+
+상위 8비트가 종류를 하위 24비트가 종류별로 다른 설명을 부여할 수 있는 임의의 데이터를 나타낸다.

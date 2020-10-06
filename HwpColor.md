@@ -24,20 +24,20 @@ public init(_ red: Int, _ green: Int, _ blue: Int)
 
 ## Properties
 
-### `r`
+### `red`
 
 ``` swift
-let r: Int
+let red: Int
 ```
 
-### `g`
+### `green`
 
 ``` swift
-let g: Int
+let green: Int
 ```
 
-### `b`
+### `blue`
 
 ``` swift
-let b: Int
+let blue: Int
 ```
