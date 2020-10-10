@@ -3,7 +3,7 @@
 문단 헤더
 
 ``` swift
-public struct HwpParaHeader: HwpDataWithVersion
+public struct HwpParaHeader: HwpFromDataWithVersion
 ```
 
 Tag ID : HWPTAG\_PARA\_HEADER
@@ -11,7 +11,7 @@ Tag ID : HWPTAG\_PARA\_HEADER
 
 ## Inheritance
 
-`HwpDataWithVersion`
+`HwpFromDataWithVersion`
 
 ## Properties
 

@@ -3,14 +3,14 @@
 문단 모양
 
 ``` swift
-public struct HwpParaShape: HwpDataWithVersion
+public struct HwpParaShape: HwpFromDataWithVersion
 ```
 
 Tag ID : HWPTAG\_PARA\_SHAPE
 
 ## Inheritance
 
-`HwpDataWithVersion`
+`HwpFromDataWithVersion`
 
 ## Properties
 

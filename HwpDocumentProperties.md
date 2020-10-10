@@ -1,19 +1,25 @@
 # HwpDocumentProperties
 
+문서 속성
+
 ``` swift
-public struct HwpDocumentProperties: HwpData
+public struct HwpDocumentProperties: HwpFromData
 ```
+
+Tag ID : HWPTAG\_DOCUMENT\_PROPERTIES
 
 ## Inheritance
 
-`HwpData`
+`HwpFromData`
 
 ## Properties
 
 ### `sectionSize`
 
+구역 개수
+
 ``` swift
-let sectionSize: UInt16
+var sectionSize: UInt16
 ```
 
 ### `startingIndex`

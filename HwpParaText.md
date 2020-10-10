@@ -3,7 +3,7 @@
 문단의 텍스트
 
 ``` swift
-public struct HwpParaText: HwpData
+public struct HwpParaText: HwpFromData
 ```
 
 Tag ID : HWPTAG\_PARA\_TEXT
@@ -12,7 +12,7 @@ Tag ID : HWPTAG\_PARA\_TEXT
 
 ## Inheritance
 
-`HwpData`
+`HwpFromData`
 
 ## Properties
 

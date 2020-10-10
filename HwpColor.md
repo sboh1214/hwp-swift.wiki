@@ -1,12 +1,12 @@
 # HwpColor
 
 ``` swift
-public struct HwpColor: Codable, Equatable
+public struct HwpColor: HwpPrimitive
 ```
 
 ## Inheritance
 
-`Codable`, `Equatable`
+`HwpPrimitive`
 
 ## Initializers
 

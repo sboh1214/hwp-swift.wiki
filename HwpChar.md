@@ -1,12 +1,12 @@
 # HwpChar
 
 ``` swift
-public struct HwpChar: Codable
+public struct HwpChar: HwpPrimitive
 ```
 
 ## Inheritance
 
-`Codable`
+`HwpPrimitive`
 
 ## Properties
 

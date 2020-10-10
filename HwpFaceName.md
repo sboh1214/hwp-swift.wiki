@@ -1,12 +1,12 @@
 # HwpFaceName
 
 ``` swift
-public struct HwpFaceName: HwpData
+public struct HwpFaceName: HwpFromData
 ```
 
 ## Inheritance
 
-`HwpData`
+`HwpFromData`
 
 ## Properties
 

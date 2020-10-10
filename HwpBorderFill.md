@@ -1,12 +1,16 @@
 # HwpBorderFill
 
+테두리/배경
+
 ``` swift
-public struct HwpBorderFill: HwpData
+public struct HwpBorderFill: HwpFromData
 ```
+
+Tag ID : HWPTAG\_BORDER\_FILL
 
 ## Inheritance
 
-`HwpData`
+`HwpFromData`
 
 ## Properties
 

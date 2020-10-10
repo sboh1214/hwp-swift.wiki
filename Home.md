@@ -6,13 +6,22 @@
   - [HwpStreamName](./HwpStreamName)
   - [HwpError](./HwpError)
   - [HwpFile](./HwpFile)
-  - [HwpCaratLocation](./HwpCaratLocation)
-  - [HwpDocumentProperties](./HwpDocumentProperties)
+  - [HwpCompatibleDocument](./HwpCompatibleDocument):
+    호환 문서
+  - [HwpLayoutCompatibility](./HwpLayoutCompatibility):
+    레이아웃 호환성
+  - [HwpCaratLocation](./HwpCaratLocation):
+    문서 내 캐럿의 위치 정보
+  - [HwpDocumentProperties](./HwpDocumentProperties):
+    문서 속성
   - [HwpStartingIndex](./HwpStartingIndex)
+  - [HwpIdMappings](./HwpIdMappings):
+    아이디 매핑 헤더
   - [HwpBinData](./HwpBinData):
     그림, OLE 등의 바이너리 데이터 아이템에 대한 정보
   - [HwpBinDataType](./HwpBinDataType)
-  - [HwpBorderFill](./HwpBorderFill)
+  - [HwpBorderFill](./HwpBorderFill):
+    테두리/배경
   - [HwpCharShape](./HwpCharShape)
   - [HwpFaceName](./HwpFaceName)
   - [HwpParaShape](./HwpParaShape):

@@ -1,12 +1,12 @@
 # HwpStartingIndex
 
 ``` swift
-public struct HwpStartingIndex: HwpData
+public struct HwpStartingIndex: HwpFromData
 ```
 
 ## Inheritance
 
-`HwpData`
+`HwpFromData`
 
 ## Properties
 

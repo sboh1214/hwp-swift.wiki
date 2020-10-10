@@ -1,12 +1,12 @@
 # HwpCharShape
 
 ``` swift
-public struct HwpCharShape: HwpDataWithVersion
+public struct HwpCharShape: HwpFromDataWithVersion
 ```
 
 ## Inheritance
 
-`HwpDataWithVersion`
+`HwpFromDataWithVersion`
 
 ## Properties
 

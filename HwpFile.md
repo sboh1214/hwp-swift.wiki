@@ -1,10 +1,20 @@
 # HwpFile
 
 ``` swift
-public class HwpFile
+public struct HwpFile: HwpPrimitive
 ```
 
+## Inheritance
+
+`HwpPrimitive`
+
 ## Initializers
+
+### `init()`
+
+``` swift
+public init()
+```
 
 ### `init(filePath:)`
 
@@ -26,14 +36,14 @@ let fileHeader: HwpFileHeader
 let docInfo: HwpDocInfo
 ```
 
-### `previewText`
-
-``` swift
-let previewText: HwpPreviewText
-```
-
 ### `sectionArray`
 
 ``` swift
 let sectionArray: [HwpSection]
+```
+
+### `previewText`
+
+``` swift
+let previewText: HwpPreviewText
 ```

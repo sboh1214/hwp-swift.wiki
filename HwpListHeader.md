@@ -3,14 +3,14 @@
 문단 리스트 헤더
 
 ``` swift
-public struct HwpListHeader: HwpData
+public struct HwpListHeader: HwpFromData
 ```
 
 Tag ID : HWPTAG\_LIST\_HEADER
 
 ## Inheritance
 
-`HwpData`
+`HwpFromData`
 
 ## Properties
 

@@ -3,12 +3,12 @@
 본문
 
 ``` swift
-public struct HwpSection: HwpDataWithVersion
+public struct HwpSection: HwpFromDataWithVersion
 ```
 
 ## Inheritance
 
-`HwpDataWithVersion`
+`HwpFromDataWithVersion`
 
 ## Properties
 

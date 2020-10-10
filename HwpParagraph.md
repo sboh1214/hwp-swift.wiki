@@ -1,12 +1,12 @@
 # HwpParagraph
 
 ``` swift
-public struct HwpParagraph: HwpRecordWithVersion
+public struct HwpParagraph: HwpFromRecordWithVersion
 ```
 
 ## Inheritance
 
-`HwpRecordWithVersion`
+`HwpFromRecordWithVersion`
 
 ## Properties
 

@@ -3,7 +3,7 @@
 문단의 영역 태그
 
 ``` swift
-public struct HwpParaRangeTag: HwpData
+public struct HwpParaRangeTag: HwpFromData
 ```
 
 range tag 정보를 정보 수만큼 읽어 온다. range tag는 텍스트의 일정 영역을 마킹하는 용도로 사용되며,
@@ -12,7 +12,7 @@ Tag ID : HWPTAG\_PARA\_RANGE\_TAG
 
 ## Inheritance
 
-`HwpData`
+`HwpFromData`
 
 ## Properties
 

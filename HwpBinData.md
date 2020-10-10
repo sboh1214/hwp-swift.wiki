@@ -3,14 +3,14 @@
 그림, OLE 등의 바이너리 데이터 아이템에 대한 정보
 
 ``` swift
-public struct HwpBinData: HwpData
+public struct HwpBinData: HwpFromData
 ```
 
 Tag ID : HWPTAG\_BIN\_DATA
 
 ## Inheritance
 
-`HwpData`
+`HwpFromData`
 
 ## Properties
 
