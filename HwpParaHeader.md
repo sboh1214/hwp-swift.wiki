@@ -95,7 +95,7 @@ let alignInfoCount: UInt16
 문단 Instance ID (unique ID)
 
 ``` swift
-let paraId: UInt32
+var paraId: UInt32
 ```
 
 ### `isTraceChange`

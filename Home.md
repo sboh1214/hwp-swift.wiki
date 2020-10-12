@@ -54,10 +54,12 @@
     미리보기 텍스트
   - [HwpSection](./HwpSection):
     본문
+  - [ExcludeEquatable](./ExcludeEquatable)
   - [HwpColor](./HwpColor)
 
 # Global Typealiases
 
+  - [HwpPrimitive](./HwpPrimitive)
   - [BYTE](./BYTE):
     부호 없는 한 바이트(0~255)
   - [WORD](./WORD):

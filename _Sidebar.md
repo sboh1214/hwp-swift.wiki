@@ -1,6 +1,7 @@
 <details>
 <summary>Types</summary>
 
+  - [ExcludeEquatable](./ExcludeEquatable)
   - [HwpBinData](./HwpBinData)
   - [HwpBinDataType](./HwpBinDataType)
   - [HwpBinaryData](./HwpBinaryData)
@@ -44,6 +45,7 @@
   - [DWORD](./DWORD)
   - [HWPUNIT](./HWPUNIT)
   - [HWPUNIT16](./HWPUNIT16)
+  - [HwpPrimitive](./HwpPrimitive)
   - [SHWPUNIT](./SHWPUNIT)
   - [WCHAR](./WCHAR)
   - [WORD](./WORD)

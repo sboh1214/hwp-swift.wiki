@@ -25,5 +25,5 @@ let targetDocument: UInt32
 ### `layoutCompatibility`
 
 ``` swift
-var layoutCompatibility: HwpLayoutCompatibility?
+let layoutCompatibility: HwpLayoutCompatibility?
 ```
