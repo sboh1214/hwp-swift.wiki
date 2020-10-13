@@ -1,12 +1,12 @@
 # HwpCharShape
 
+글자 모양
+
 ``` swift
-public struct HwpCharShape: HwpFromDataWithVersion
+public struct HwpCharShape
 ```
 
-## Inheritance
-
-`HwpFromDataWithVersion`
+Tag ID : HWPTAG\_CHAR\_SHAPE
 
 ## Properties
 

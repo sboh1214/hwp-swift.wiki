@@ -22,7 +22,8 @@
   - [HwpBinDataType](./HwpBinDataType)
   - [HwpBorderFill](./HwpBorderFill):
     테두리/배경
-  - [HwpCharShape](./HwpCharShape)
+  - [HwpCharShape](./HwpCharShape):
+    글자 모양
   - [HwpFaceName](./HwpFaceName)
   - [HwpParaShape](./HwpParaShape):
     문단 모양
