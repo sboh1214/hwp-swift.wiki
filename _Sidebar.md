@@ -7,6 +7,7 @@
   - [HwpBinaryData](./HwpBinaryData)
   - [HwpBorderFill](./HwpBorderFill)
   - [HwpBorderType](./HwpBorderType)
+  - [HwpBullet](./HwpBullet)
   - [HwpCaratLocation](./HwpCaratLocation)
   - [HwpChar](./HwpChar)
   - [HwpCharShape](./HwpCharShape)
@@ -23,6 +24,8 @@
   - [HwpIdMappings](./HwpIdMappings)
   - [HwpLayoutCompatibility](./HwpLayoutCompatibility)
   - [HwpListHeader](./HwpListHeader)
+  - [HwpNumbering](./HwpNumbering)
+  - [HwpNumberingFormat](./HwpNumberingFormat)
   - [HwpParaCharShape](./HwpParaCharShape)
   - [HwpParaHeader](./HwpParaHeader)
   - [HwpParaLineSeg](./HwpParaLineSeg)
@@ -34,6 +37,9 @@
   - [HwpSection](./HwpSection)
   - [HwpStartingIndex](./HwpStartingIndex)
   - [HwpStreamName](./HwpStreamName)
+  - [HwpStyle](./HwpStyle)
+  - [HwpTabDef](./HwpTabDef)
+  - [HwpTabInfo](./HwpTabInfo)
   - [HwpVersion](./HwpVersion)
 
 </details>

@@ -10,11 +10,6 @@
     호환 문서
   - [HwpLayoutCompatibility](./HwpLayoutCompatibility):
     레이아웃 호환성
-  - [HwpCaratLocation](./HwpCaratLocation):
-    문서 내 캐럿의 위치 정보
-  - [HwpDocumentProperties](./HwpDocumentProperties):
-    문서 속성
-  - [HwpStartingIndex](./HwpStartingIndex)
   - [HwpIdMappings](./HwpIdMappings):
     아이디 매핑 헤더
   - [HwpBinData](./HwpBinData):
@@ -22,11 +17,27 @@
   - [HwpBinDataType](./HwpBinDataType)
   - [HwpBorderFill](./HwpBorderFill):
     테두리/배경
+  - [HwpBullet](./HwpBullet):
+    글머리표
   - [HwpCharShape](./HwpCharShape):
     글자 모양
   - [HwpFaceName](./HwpFaceName)
+  - [HwpNumbering](./HwpNumbering):
+    문단 번호
+  - [HwpNumberingFormat](./HwpNumberingFormat)
   - [HwpParaShape](./HwpParaShape):
     문단 모양
+  - [HwpStyle](./HwpStyle):
+    스타일(문단 스타일)
+  - [HwpTabDef](./HwpTabDef):
+    탭 정의
+  - [HwpTabInfo](./HwpTabInfo):
+    탭 정보 (count 개수)
+  - [HwpCaratLocation](./HwpCaratLocation):
+    문서 내 캐럿의 위치 정보
+  - [HwpDocumentProperties](./HwpDocumentProperties):
+    문서 속성
+  - [HwpStartingIndex](./HwpStartingIndex)
   - [HwpVersion](./HwpVersion):
     파일 버전. 0xMMnnPPrr의 형태(예 5.0.3.0)
   - [HwpChar](./HwpChar)

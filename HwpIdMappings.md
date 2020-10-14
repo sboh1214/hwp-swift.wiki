@@ -34,8 +34,32 @@ var borderFillArray: [HwpBorderFill]
 var charShapeArray: [HwpCharShape]
 ```
 
+### `tabDefArray`
+
+``` swift
+var tabDefArray: [HwpTabDef]
+```
+
+### `numberingArray`
+
+``` swift
+var numberingArray: [HwpNumbering]
+```
+
+### `bulletArray`
+
+``` swift
+var bulletArray: [HwpBullet]
+```
+
 ### `paraShapeArray`
 
 ``` swift
 var paraShapeArray: [HwpParaShape]
+```
+
+### `styleArray`
+
+``` swift
+var styleArray: [HwpStyle]
 ```
