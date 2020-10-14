@@ -3,7 +3,7 @@
 파일 버전. 0xMMnnPPrr의 형태(예 5.0.3.0)
 
 ``` swift
-public struct HwpVersion: HwpFromData, Comparable
+public struct HwpVersion: HwpFromData
 ```
 
   - MM: 문서 형식의 구조가 완전히 바뀌는 것을 나타냄. 숫
@@ -22,6 +22,14 @@ public struct HwpVersion: HwpFromData, Comparable
 ## Inheritance
 
 `Comparable`, `HwpFromData`
+
+## Initializers
+
+### `init(_:_:_:_:)`
+
+``` swift
+public init(_ major: Int, _ minor: Int, _ build: Int, _ revision: Int)
+```
 
 ## Properties
 
