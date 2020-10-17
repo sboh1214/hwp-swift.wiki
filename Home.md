@@ -22,6 +22,7 @@
   - [HwpCharShape](./HwpCharShape):
     글자 모양
   - [HwpFaceName](./HwpFaceName)
+  - [HwpForbiddenChar](./HwpForbiddenChar)
   - [HwpNumbering](./HwpNumbering):
     문단 번호
   - [HwpNumberingFormat](./HwpNumberingFormat)

@@ -21,6 +21,7 @@
   - [HwpFaceName](./HwpFaceName)
   - [HwpFile](./HwpFile)
   - [HwpFileHeader](./HwpFileHeader)
+  - [HwpForbiddenChar](./HwpForbiddenChar)
   - [HwpIdMappings](./HwpIdMappings)
   - [HwpLayoutCompatibility](./HwpLayoutCompatibility)
   - [HwpListHeader](./HwpListHeader)
