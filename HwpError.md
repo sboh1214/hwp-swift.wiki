@@ -52,6 +52,12 @@ case invalidFileHeaderSignature(signature: String)
 case unidentifiedTag(tagId: UInt32)
 ```
 
+### `invalidCtrlId`
+
+``` swift
+case invalidCtrlId(ctrlId: UInt32)
+```
+
 ## Properties
 
 ### `description`

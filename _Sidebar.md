@@ -41,6 +41,7 @@
   - [HwpStyle](./HwpStyle)
   - [HwpTabDef](./HwpTabDef)
   - [HwpTabInfo](./HwpTabInfo)
+  - [HwpTable](./HwpTable)
   - [HwpVersion](./HwpVersion)
 
 </details>

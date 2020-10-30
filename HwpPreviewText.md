@@ -11,3 +11,11 @@ PrvText 스트림에는 미리보기 텍스트가 유니코드 문자열로 저�
 ## Inheritance
 
 `HwpFromData`
+
+## Properties
+
+### `text`
+
+``` swift
+let text: String
+```

@@ -41,9 +41,9 @@
   - [HwpStartingIndex](./HwpStartingIndex)
   - [HwpVersion](./HwpVersion):
     파일 버전. 0xMMnnPPrr의 형태(예 5.0.3.0)
+  - [HwpTable](./HwpTable)
   - [HwpChar](./HwpChar)
-  - [HwpCtrlHeader](./HwpCtrlHeader):
-    컨트롤 헤더
+  - [HwpCtrlHeader](./HwpCtrlHeader)
   - [HwpListHeader](./HwpListHeader):
     문단 리스트 헤더
   - [HwpParaCharShape](./HwpParaCharShape):
