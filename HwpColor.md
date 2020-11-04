@@ -13,7 +13,7 @@ public struct HwpColor: HwpPrimitive
 ### `init(_:)`
 
 ``` swift
-public init(_ data: UInt32)
+public init(_ data: COLORREF)
 ```
 
 ### `init(_:_:_:)`

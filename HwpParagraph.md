@@ -25,25 +25,25 @@ var paraText: HwpParaText?
 ### `paraCharShape`
 
 ``` swift
-var paraCharShape: HwpParaCharShape?
+var paraCharShape: HwpParaCharShape
 ```
 
-### `paraLineSegArray`
+### `paraLineSeg`
 
 ``` swift
-var paraLineSegArray: [HwpParaLineSeg]?
+var paraLineSeg: HwpParaLineSeg
+```
+
+### `ctrlHeaderArray`
+
+``` swift
+var ctrlHeaderArray: [HwpCtrlId]?
 ```
 
 ### `paraRangeTagArray`
 
 ``` swift
 var paraRangeTagArray: [HwpParaRangeTag]?
-```
-
-### `ctrlHeaderArray`
-
-``` swift
-var ctrlHeaderArray: [HwpCtrlHeader]?
 ```
 
 ### `listHeaderArray`

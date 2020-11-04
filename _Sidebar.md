@@ -13,8 +13,12 @@
   - [HwpCharShape](./HwpCharShape)
   - [HwpCharType](./HwpCharType)
   - [HwpColor](./HwpColor)
+  - [HwpColumn](./HwpColumn)
+  - [HwpCommonCtrlId](./HwpCommonCtrlId)
+  - [HwpCommonCtrlProperty](./HwpCommonCtrlProperty)
   - [HwpCompatibleDocument](./HwpCompatibleDocument)
   - [HwpCtrlHeader](./HwpCtrlHeader)
+  - [HwpCtrlId](./HwpCtrlId)
   - [HwpDocInfo](./HwpDocInfo)
   - [HwpDocumentProperties](./HwpDocumentProperties)
   - [HwpError](./HwpError)
@@ -22,14 +26,17 @@
   - [HwpFile](./HwpFile)
   - [HwpFileHeader](./HwpFileHeader)
   - [HwpForbiddenChar](./HwpForbiddenChar)
+  - [HwpGenShapeObject](./HwpGenShapeObject)
   - [HwpIdMappings](./HwpIdMappings)
   - [HwpLayoutCompatibility](./HwpLayoutCompatibility)
   - [HwpListHeader](./HwpListHeader)
   - [HwpNumbering](./HwpNumbering)
   - [HwpNumberingFormat](./HwpNumberingFormat)
+  - [HwpOtherCtrlId](./HwpOtherCtrlId)
   - [HwpParaCharShape](./HwpParaCharShape)
   - [HwpParaHeader](./HwpParaHeader)
   - [HwpParaLineSeg](./HwpParaLineSeg)
+  - [HwpParaLineSegInternal](./HwpParaLineSegInternal)
   - [HwpParaRangeTag](./HwpParaRangeTag)
   - [HwpParaShape](./HwpParaShape)
   - [HwpParaText](./HwpParaText)
@@ -42,7 +49,9 @@
   - [HwpTabDef](./HwpTabDef)
   - [HwpTabInfo](./HwpTabInfo)
   - [HwpTable](./HwpTable)
+  - [HwpTableProperty](./HwpTableProperty)
   - [HwpVersion](./HwpVersion)
+  - [HwpZoneProperty](./HwpZoneProperty)
 
 </details>
 
@@ -50,6 +59,7 @@
 <summary>Global Typealiases</summary>
 
   - [BYTE](./BYTE)
+  - [COLORREF](./COLORREF)
   - [DWORD](./DWORD)
   - [HWPUNIT](./HWPUNIT)
   - [HWPUNIT16](./HWPUNIT16)
