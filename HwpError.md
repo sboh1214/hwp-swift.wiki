@@ -58,10 +58,16 @@ case unidentifiedTag(tagId: UInt32)
 case invalidCtrlId(ctrlId: UInt32)
 ```
 
-### `dataIsNotEOF`
+### `bytesAreNotEOF`
 
 ``` swift
-case dataIsNotEOF(model: Any, remain: Int)
+case bytesAreNotEOF(model: Any, remain: Int)
+```
+
+### `bitsAreNotEOF`
+
+``` swift
+case bitsAreNotEOF(model: Any, remain: Int)
 ```
 
 ## Properties

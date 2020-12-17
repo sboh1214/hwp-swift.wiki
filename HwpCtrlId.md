@@ -30,10 +30,22 @@ case table(: HwpTable)
 case genShapeObject(: HwpGenShapeObject)
 ```
 
+### `section`
+
+``` swift
+case section(: HwpSectionDef)
+```
+
 ### `column`
 
 ``` swift
 case column(: HwpColumn)
+```
+
+### `pageNumberPosition`
+
+``` swift
+case pageNumberPosition(: HwpPageNumberPosition)
 ```
 
 ### `notImplemented`

@@ -42,12 +42,24 @@
   - [HwpDocumentProperties](./HwpDocumentProperties):
     문서 속성
   - [HwpStartingIndex](./HwpStartingIndex)
+  - [HwpFileLicense](./HwpFileLicense)
+  - [HwpFileProperty](./HwpFileProperty)
   - [HwpVersion](./HwpVersion):
     파일 버전. 0xMMnnPPrr의 형태(예 5.0.3.0)
   - [HwpColumn](./HwpColumn)
   - [HwpCommonCtrlProperty](./HwpCommonCtrlProperty):
     개체 공통 속성
   - [HwpGenShapeObject](./HwpGenShapeObject)
+  - [HwpPageNumberPosition](./HwpPageNumberPosition):
+    4.3.10.9. 쪽 번호 위치
+  - [HwpFootnoteShape](./HwpFootnoteShape):
+    4.3.10.1.2. 각주/미주 모양
+  - [HwpPageBorderFill](./HwpPageBorderFill):
+    4.3.10.1.3. 쪽 테두리/배경
+  - [HwpPageDef](./HwpPageDef):
+    4.3.10.1.1. 용지 설정
+  - [HwpSectionDef](./HwpSectionDef):
+    구역 정의
   - [HwpTable](./HwpTable)
   - [HwpTableProperty](./HwpTableProperty)
   - [HwpZoneProperty](./HwpZoneProperty)
@@ -72,7 +84,7 @@
   - [HwpDocInfo](./HwpDocInfo):
     문서 정보
   - [HwpFileHeader](./HwpFileHeader):
-    파일 인식 정보
+    3.2.1. 파일 인식 정보
   - [HwpPreviewText](./HwpPreviewText):
     미리보기 텍스트
   - [HwpSection](./HwpSection):

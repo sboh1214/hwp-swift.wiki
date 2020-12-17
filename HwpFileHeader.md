@@ -1,6 +1,6 @@
 # HwpFileHeader
 
-파일 인식 정보
+3.2.1. 파일 인식 정보
 
 ``` swift
 public struct HwpFileHeader: HwpFromData
@@ -16,40 +16,30 @@ public struct HwpFileHeader: HwpFromData
 
 ### `signature`
 
-signature. 문서 파일은 "HWP Document File"
+signature
 
 ``` swift
-let signature: String
+var signature: String
 ```
+
+문서 파일은 "HWP Document File"
 
 ### `version`
 
 ``` swift
-let version: HwpVersion
+var version: HwpVersion
 ```
 
-### `isCompressed`
-
-압축 여부
+### `fileProperty`
 
 ``` swift
-let isCompressed: Bool
+var fileProperty: HwpFileProperty
 ```
 
-### `isEncrypted`
-
-암호 설정 여부
+### `fileLicense`
 
 ``` swift
-let isEncrypted: Bool
-```
-
-### `isHavekoreaOpenLicense`
-
-CCL, 공공누리 라이선스 정보
-
-``` swift
-let isHavekoreaOpenLicense: Bool
+var fileLicense: HwpFileLicense
 ```
 
 ### `encryptVersion`
@@ -57,7 +47,7 @@ let isHavekoreaOpenLicense: Bool
 EncryptVersion
 
 ``` swift
-let encryptVersion: UInt32
+var encryptVersion: UInt32
 ```
 
   - 0 : None
@@ -72,6 +62,8 @@ let encryptVersion: UInt32
 
 ### `koreaOpenLicense`
 
+공공누리 Korea Open Government License
+
 ``` swift
-let koreaOpenLicense: UInt8
+var koreaOpenLicense: UInt8
 ```
