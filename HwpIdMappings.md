@@ -10,126 +10,6 @@ Tag ID : HWPTAG\_ID\_MAPPINGS
 
 ## Properties
 
-### `binaryDataCount`
-
-바이너리 데이터
-
-``` swift
-let binaryDataCount: Int32
-```
-
-### `faceNameKoreanCount`
-
-한글 글꼴
-
-``` swift
-let faceNameKoreanCount: Int32
-```
-
-### `faceNameEnglishCount`
-
-영어 글꼴
-
-``` swift
-let faceNameEnglishCount: Int32
-```
-
-### `faceNameChineseCount`
-
-한자 글꼴
-
-``` swift
-let faceNameChineseCount: Int32
-```
-
-### `faceNameJapaneseCount`
-
-일어 글꼴
-
-``` swift
-let faceNameJapaneseCount: Int32
-```
-
-### `faceNameEtcCount`
-
-기타 글꼴
-
-``` swift
-let faceNameEtcCount: Int32
-```
-
-### `faceNameSymbolCount`
-
-기호 글꼴
-
-``` swift
-let faceNameSymbolCount: Int32
-```
-
-### `faceNameUserCount`
-
-사용자 글꼴
-
-``` swift
-let faceNameUserCount: Int32
-```
-
-### `borderFillCount`
-
-테두리/배경
-
-``` swift
-let borderFillCount: Int32
-```
-
-### `charShapeCount`
-
-글자 모양
-
-``` swift
-let charShapeCount: Int32
-```
-
-### `tabDefCount`
-
-탭 정의
-
-``` swift
-let tabDefCount: Int32
-```
-
-### `numberingCount`
-
-문단 번호
-
-``` swift
-let numberingCount: Int32
-```
-
-### `bulletCount`
-
-글머리표
-
-``` swift
-let bulletCount: Int32
-```
-
-### `paraShapeCount`
-
-문단 모양
-
-``` swift
-let paraShapeCount: Int32
-```
-
-### `styleCount`
-
-스타일
-
-``` swift
-let styleCount: Int32
-```
-
 ### `memoShapeCount`
 
 메모 모양 (5.0.2.1 이상)
@@ -154,13 +34,17 @@ var changeTraceCount: Int32?
 var changeTraceUserCount: Int32?
 ```
 
-### `binDataArray`
+### `binaryDataArray`
+
+바이너리 데이터
 
 ``` swift
-var binDataArray: [HwpBinData]
+var binaryDataArray: [HwpBinData]
 ```
 
 ### `faceNameKoreanArray`
+
+한글 글꼴
 
 ``` swift
 var faceNameKoreanArray: [HwpFaceName]
@@ -168,11 +52,15 @@ var faceNameKoreanArray: [HwpFaceName]
 
 ### `faceNameEnglishArray`
 
+영어 글꼴
+
 ``` swift
 var faceNameEnglishArray: [HwpFaceName]
 ```
 
 ### `faceNameChineseArray`
+
+한자 글꼴
 
 ``` swift
 var faceNameChineseArray: [HwpFaceName]
@@ -180,11 +68,15 @@ var faceNameChineseArray: [HwpFaceName]
 
 ### `faceNameJapaneseArray`
 
+일어 글꼴
+
 ``` swift
 var faceNameJapaneseArray: [HwpFaceName]
 ```
 
 ### `faceNameEtcArray`
+
+기타 글꼴
 
 ``` swift
 var faceNameEtcArray: [HwpFaceName]
@@ -192,11 +84,15 @@ var faceNameEtcArray: [HwpFaceName]
 
 ### `faceNameSymbolArray`
 
+기호 글꼴
+
 ``` swift
 var faceNameSymbolArray: [HwpFaceName]
 ```
 
 ### `faceNameUserArray`
+
+사용자 글꼴
 
 ``` swift
 var faceNameUserArray: [HwpFaceName]
@@ -204,11 +100,15 @@ var faceNameUserArray: [HwpFaceName]
 
 ### `borderFillArray`
 
+테두리/배경
+
 ``` swift
 var borderFillArray: [HwpBorderFill]
 ```
 
 ### `charShapeArray`
+
+글자 모양
 
 ``` swift
 var charShapeArray: [HwpCharShape]
@@ -216,11 +116,15 @@ var charShapeArray: [HwpCharShape]
 
 ### `tabDefArray`
 
+탭 정의
+
 ``` swift
 var tabDefArray: [HwpTabDef]
 ```
 
 ### `numberingArray`
+
+문단 번호
 
 ``` swift
 var numberingArray: [HwpNumbering]
@@ -228,17 +132,23 @@ var numberingArray: [HwpNumbering]
 
 ### `bulletArray`
 
+글머리표
+
 ``` swift
 var bulletArray: [HwpBullet]
 ```
 
 ### `paraShapeArray`
 
+문단 모양
+
 ``` swift
 var paraShapeArray: [HwpParaShape]
 ```
 
 ### `styleArray`
+
+스타일
 
 ``` swift
 var styleArray: [HwpStyle]
