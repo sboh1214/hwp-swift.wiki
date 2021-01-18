@@ -16,11 +16,24 @@ public struct HwpFile: HwpPrimitive
 public init()
 ```
 
-### `init(filePath:)`
+### `init(fromPath:)`
 
 ``` swift
-public init(filePath: String) throws
+public init(fromPath filePath: String) throws
 ```
+
+### `init(fromWrapper:)`
+
+<dl>
+<dt><code>os(iOS) || os(watchOS) || os(tvOS) || os(macOS)</code></dt>
+<dd>
+
+``` swift
+public init(fromWrapper fileWrapper: FileWrapper) throws
+```
+
+</dd>
+</dl>
 
 ## Properties
 

@@ -10,10 +10,10 @@ public enum HwpError
 
 ## Enumeration Cases
 
-### `invalidFilePath`
+### `invalidFile`
 
 ``` swift
-case invalidFilePath(path: String)
+case invalidFile(path: String)
 ```
 
 ### `streamDoesNotExist`
