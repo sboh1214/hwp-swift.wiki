@@ -10,16 +10,22 @@ public struct HwpColor: HwpPrimitive
 
 ## Initializers
 
+### `init()`
+
+``` swift
+internal init()
+```
+
 ### `init(_:)`
 
 ``` swift
-public init(_ data: COLORREF)
+init(_ data: COLORREF)
 ```
 
 ### `init(_:_:_:)`
 
 ``` swift
-public init(_ red: Int, _ green: Int, _ blue: Int)
+init(_ red: Int, _ green: Int, _ blue: Int)
 ```
 
 ## Properties
