@@ -1,0 +1,135 @@
+# HwpCharShapeProperty
+
+``` swift
+public struct HwpCharShapeProperty
+```
+
+## Properties
+
+### `isItalic`
+
+기울임 여부
+
+``` swift
+var isItalic: Bool
+```
+
+### `isBold`
+
+진하게 여부
+
+``` swift
+var isBold: Bool
+```
+
+### `underlineType`
+
+밑줄 종류
+
+``` swift
+var underlineType: HwpUnderlineType
+```
+
+### `underlineShape`
+
+밑줄 모양
+
+``` swift
+var underlineShape: Int
+```
+
+### `borderlineType`
+
+외곽선 종류
+
+``` swift
+var borderlineType: HwpBorderLineType
+```
+
+### `shadowType`
+
+그림자 종류
+
+``` swift
+var shadowType: HwpShadowType
+```
+
+### `isRelief`
+
+양각 여부
+
+``` swift
+var isRelief: Bool
+```
+
+### `isCounterRelief`
+
+음각 여부
+
+``` swift
+var isCounterRelief: Bool
+```
+
+### `isSuperscript`
+
+위 첨자 여부
+
+``` swift
+var isSuperscript: Bool
+```
+
+### `isSubscript`
+
+아래 첨자 여부
+
+``` swift
+var isSubscript: Bool
+```
+
+### `reserved`
+
+Reserved
+
+``` swift
+var reserved: Bool
+```
+
+### `strikethrough`
+
+취소선 여부
+
+``` swift
+var strikethrough: Int
+```
+
+### `emphasisType`
+
+강조점 종류
+
+``` swift
+var emphasisType: HwpEmphasisType
+```
+
+### `doesAdjustBlank`
+
+글꼴에 어울리는 빈칸 사용 여부
+
+``` swift
+var doesAdjustBlank: Bool
+```
+
+### `strikethroughShape`
+
+취소선 모양
+
+``` swift
+var strikethroughShape: Int
+```
+
+### `isKerning`
+
+Kerning 여부
+
+``` swift
+var isKerning: Bool
+```

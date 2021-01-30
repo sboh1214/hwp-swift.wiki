@@ -5,7 +5,6 @@
   - [HwpOtherCtrlId](./HwpOtherCtrlId)
   - [HwpBorderType](./HwpBorderType):
     테두리선 종류
-  - [HwpCharType](./HwpCharType)
   - [HwpStreamName](./HwpStreamName)
   - [HwpError](./HwpError)
   - [HwpFile](./HwpFile)
@@ -15,6 +14,13 @@
     레이아웃 호환성
   - [HwpIdMappings](./HwpIdMappings):
     아이디 매핑 헤더
+  - [HwpCharShape](./HwpCharShape):
+    글자 모양
+  - [HwpCharShapeProperty](./HwpCharShapeProperty)
+  - [HwpUnderlineType](./HwpUnderlineType)
+  - [HwpBorderLineType](./HwpBorderLineType)
+  - [HwpShadowType](./HwpShadowType)
+  - [HwpEmphasisType](./HwpEmphasisType)
   - [HwpBinData](./HwpBinData):
     그림, OLE 등의 바이너리 데이터 아이템에 대한 정보
   - [HwpBinDataType](./HwpBinDataType)
@@ -22,8 +28,6 @@
     테두리/배경
   - [HwpBullet](./HwpBullet):
     글머리표
-  - [HwpCharShape](./HwpCharShape):
-    글자 모양
   - [HwpFaceName](./HwpFaceName)
   - [HwpForbiddenChar](./HwpForbiddenChar)
   - [HwpNumbering](./HwpNumbering):
@@ -64,6 +68,7 @@
   - [HwpTableProperty](./HwpTableProperty)
   - [HwpZoneProperty](./HwpZoneProperty)
   - [HwpChar](./HwpChar)
+  - [HwpCharType](./HwpCharType)
   - [HwpCtrlHeader](./HwpCtrlHeader)
   - [HwpListHeader](./HwpListHeader):
     문단 리스트 헤더

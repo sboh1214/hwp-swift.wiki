@@ -63,23 +63,23 @@ let baseSize: Int32
 속성
 
 ``` swift
-let property: UInt32
+let property: HwpCharShapeProperty
 ```
 
-### `shadowInterval`
+### `shadowIntervalX`
 
-그림자 간격, -100%~100%
+그림자 간격 X, -100%~100%
 
 ``` swift
-let shadowInterval: Int8
+let shadowIntervalX: Int8
 ```
 
-### `shadowInterval2`
+### `shadowIntervalY`
 
-그림자 간격, -100%~100%
+그림자 간격 Y, -100%~100%
 
 ``` swift
-let shadowInterval2: Int8
+let shadowIntervalY: Int8
 ```
 
 ### `faceColor`

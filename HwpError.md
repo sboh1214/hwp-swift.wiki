@@ -10,12 +10,6 @@ public enum HwpError
 
 ## Enumeration Cases
 
-### `invalidFile`
-
-``` swift
-case invalidFile(path: String)
-```
-
 ### `streamDoesNotExist`
 
 ``` swift
@@ -68,6 +62,12 @@ case bytesAreNotEOF(model: Any, remain: Int)
 
 ``` swift
 case bitsAreNotEOF(model: Any, remain: Int)
+```
+
+### `invalidRawValueForEnum`
+
+``` swift
+case invalidRawValueForEnum(model: Any, rawValue: Int)
 ```
 
 ## Properties
