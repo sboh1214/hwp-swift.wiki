@@ -14,6 +14,12 @@
     레이아웃 호환성
   - [HwpIdMappings](./HwpIdMappings):
     아이디 매핑 헤더
+  - [HwpBinData](./HwpBinData):
+    그림, OLE 등의 바이너리 데이터 아이템에 대한 정보
+  - [HwpBinDataProperty](./HwpBinDataProperty)
+  - [HwpBinDataType](./HwpBinDataType)
+  - [HwpBinDataCompressType](./HwpBinDataCompressType)
+  - [HwpBinDataState](./HwpBinDataState)
   - [HwpCharShape](./HwpCharShape):
     글자 모양
   - [HwpCharShapeProperty](./HwpCharShapeProperty)
@@ -21,9 +27,6 @@
   - [HwpBorderLineType](./HwpBorderLineType)
   - [HwpShadowType](./HwpShadowType)
   - [HwpEmphasisType](./HwpEmphasisType)
-  - [HwpBinData](./HwpBinData):
-    그림, OLE 등의 바이너리 데이터 아이템에 대한 정보
-  - [HwpBinDataType](./HwpBinDataType)
   - [HwpBorderFill](./HwpBorderFill):
     테두리/배경
   - [HwpBullet](./HwpBullet):

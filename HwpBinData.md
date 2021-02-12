@@ -14,12 +14,10 @@ Tag ID : HWPTAG\_BIN\_DATA
 
 ## Properties
 
-### `type`
-
-속성 -\> type
+### `property`
 
 ``` swift
-let type: HwpBinDataType
+var property: HwpBinDataProperty
 ```
 
 ### `absolutePath`
@@ -27,7 +25,7 @@ let type: HwpBinDataType
 Type이 "LINK"일 때, 연결 파일의 절대 경로
 
 ``` swift
-var absolutePath: [WCHAR]?
+var absolutePath: String?
 ```
 
 ### `relativePath`
@@ -35,7 +33,7 @@ var absolutePath: [WCHAR]?
 Type이 "LINK"일 때, 연결 파일의 상대 경로
 
 ``` swift
-var relativePath: [WCHAR]?
+var relativePath: String?
 ```
 
 ### `streamId`
@@ -46,20 +44,12 @@ Type이 "EMBEDDING"이거나 "STORAGE"일 때, BINDATASTORAGE에 저장된 바�
 var streamId: UInt16?
 ```
 
-### `extensionLength`
-
-Type이 "EMBEDDING"일 때, 바이너리 데이터의 형식 이름의 길이
-
-``` swift
-var extensionLength: WORD?
-```
-
 ### `extensionName`
 
 Type이 "EMBEDDING"일 때 extension("." 제외)
 
 ``` swift
-var extensionName: [WCHAR]?
+var extensionName: String?
 ```
 
 그림의 경우 jpg, bmp, gif

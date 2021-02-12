@@ -3,6 +3,9 @@
 
   - [ExcludeEquatable](./ExcludeEquatable)
   - [HwpBinData](./HwpBinData)
+  - [HwpBinDataCompressType](./HwpBinDataCompressType)
+  - [HwpBinDataProperty](./HwpBinDataProperty)
+  - [HwpBinDataState](./HwpBinDataState)
   - [HwpBinDataType](./HwpBinDataType)
   - [HwpBinaryData](./HwpBinaryData)
   - [HwpBorderFill](./HwpBorderFill)

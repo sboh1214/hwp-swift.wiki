@@ -34,12 +34,12 @@ var changeTraceCount: Int32?
 var changeTraceUserCount: Int32?
 ```
 
-### `binaryDataArray`
+### `binDataArray`
 
 바이너리 데이터
 
 ``` swift
-var binaryDataArray: [HwpBinData]
+var binDataArray: [HwpBinData]
 ```
 
 ### `faceNameKoreanArray`
