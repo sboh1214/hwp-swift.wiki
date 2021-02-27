@@ -19,7 +19,7 @@ var otherCtrlId: HwpOtherCtrlId
 속성의 bit 0-15
 
 ``` swift
-var property: UInt16
+var property: HwpColumnProperty
 ```
 
 ### `spacing`
@@ -27,7 +27,7 @@ var property: UInt16
 단 사이 간격
 
 ``` swift
-var spacing: HWPUNIT16
+var spacing: HWPUNIT16?
 ```
 
 ### `widthArray`
@@ -35,12 +35,19 @@ var spacing: HWPUNIT16
 단 너비가 동일하지 않으면, 단의 개수만큼 단의 폭
 
 ``` swift
-var widthArray: [WORD]
+var widthArray: [WORD]?
+```
+
+### `property2`
+
+속성의 bit 16-32
+
+``` swift
+var property2: UInt16?
 ```
 
 ### `dividerType`
 
-속성의 bit 16-32
 단 구분선 종류
 
 ``` swift
@@ -61,4 +68,12 @@ var dividerThickness: UInt8
 
 ``` swift
 var dividerColor: HwpColor
+```
+
+### `unknown`
+
+Unknown 6 bytes
+
+``` swift
+var unknown: Data?
 ```

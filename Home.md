@@ -54,6 +54,9 @@
   - [HwpVersion](./HwpVersion):
     파일 버전. 0xMMnnPPrr의 형태(예 5.0.3.0)
   - [HwpColumn](./HwpColumn)
+  - [HwpColumnProperty](./HwpColumnProperty)
+  - [HwpColumnType](./HwpColumnType)
+  - [HwpColumnDirection](./HwpColumnDirection)
   - [HwpCommonCtrlProperty](./HwpCommonCtrlProperty):
     개체 공통 속성
   - [HwpGenShapeObject](./HwpGenShapeObject)
