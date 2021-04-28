@@ -3,12 +3,16 @@
 문단 번호
 
 ``` swift
-public struct HwpNumbering
+public struct HwpNumbering 
 ```
 
 Tag ID : HWPTAG\_NUMBERING
 
   - 잘못된 문서화
+
+## Inheritance
+
+[`HwpFromDataWithVersion`](./HwpFromDataWithVersion)
 
 ## Properties
 
@@ -17,7 +21,7 @@ Tag ID : HWPTAG\_NUMBERING
 7회 반복 수준(1~7)
 
 ``` swift
-var formatArray: [HwpNumberingFormat]
+public var formatArray: [HwpNumberingFormat]
 ```
 
 각 레벨에 해당하는 숫자 또는 문자 또는 기호를 표시
@@ -27,7 +31,7 @@ var formatArray: [HwpNumberingFormat]
 시작 번호
 
 ``` swift
-let startingIndex: UInt16
+public let startingIndex: UInt16
 ```
 
 ### `startingIndexArray`
@@ -35,7 +39,7 @@ let startingIndex: UInt16
 수준별 시작번호 (5.0.2.5 이상)
 
 ``` swift
-var startingIndexArray: [UInt32]?
+public var startingIndexArray: [UInt32]?
 ```
 
 ### `extendedFormatArray`
@@ -43,7 +47,7 @@ var startingIndexArray: [UInt32]?
 3회 반복 수준(8~10)
 
 ``` swift
-var extendedFormatArray: [HwpNumberingFormat]?
+public var extendedFormatArray: [HwpNumberingFormat]?
 ```
 
 각 레벨에 해당하는 숫자 또는 문자 또는 기호를 표시
@@ -53,5 +57,5 @@ var extendedFormatArray: [HwpNumberingFormat]?
 확장 수준별 시작번호 (5.1.0.0 이상)
 
 ``` swift
-var extendedStartingIndexArray: [UInt32]?
+public var extendedStartingIndexArray: [UInt32]?
 ```

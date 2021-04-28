@@ -1,8 +1,12 @@
 # HwpColumn
 
 ``` swift
-public struct HwpColumn
+public struct HwpColumn 
 ```
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -11,7 +15,7 @@ public struct HwpColumn
 ctrl id
 
 ``` swift
-var otherCtrlId: HwpOtherCtrlId
+public var otherCtrlId: HwpOtherCtrlId
 ```
 
 ### `property`
@@ -19,7 +23,7 @@ var otherCtrlId: HwpOtherCtrlId
 속성의 bit 0-15
 
 ``` swift
-var property: HwpColumnProperty
+public var property: HwpColumnProperty
 ```
 
 ### `spacing`
@@ -27,7 +31,7 @@ var property: HwpColumnProperty
 단 사이 간격
 
 ``` swift
-var spacing: HWPUNIT16?
+public var spacing: HWPUNIT16?
 ```
 
 ### `widthArray`
@@ -35,7 +39,7 @@ var spacing: HWPUNIT16?
 단 너비가 동일하지 않으면, 단의 개수만큼 단의 폭
 
 ``` swift
-var widthArray: [WORD]?
+public var widthArray: [WORD]?
 ```
 
 ### `property2`
@@ -43,7 +47,7 @@ var widthArray: [WORD]?
 속성의 bit 16-32
 
 ``` swift
-var property2: UInt16?
+public var property2: UInt16?
 ```
 
 ### `dividerType`
@@ -51,7 +55,7 @@ var property2: UInt16?
 단 구분선 종류
 
 ``` swift
-var dividerType: UInt8
+public var dividerType: UInt8
 ```
 
 ### `dividerThickness`
@@ -59,7 +63,7 @@ var dividerType: UInt8
 단 구분선 굵기
 
 ``` swift
-var dividerThickness: UInt8
+public var dividerThickness: UInt8
 ```
 
 ### `dividerColor`
@@ -67,7 +71,7 @@ var dividerThickness: UInt8
 단 구분선 색상
 
 ``` swift
-var dividerColor: HwpColor
+public var dividerColor: HwpColor
 ```
 
 ### `unknown`
@@ -75,5 +79,5 @@ var dividerColor: HwpColor
 Unknown 6 bytes
 
 ``` swift
-var unknown: Data?
+public var unknown: Data?
 ```

@@ -1,61 +1,65 @@
 # HwpFaceName
 
 ``` swift
-public struct HwpFaceName
+public struct HwpFaceName 
 ```
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
 ### `property`
 
 ``` swift
-let property: BYTE
+public let property: BYTE
 ```
 
 ### `faceNameLength`
 
 ``` swift
-let faceNameLength: WORD
+public let faceNameLength: WORD
 ```
 
 ### `faceName`
 
 ``` swift
-let faceName: String?
+public let faceName: String?
 ```
 
 ### `alternativeFaceType`
 
 ``` swift
-var alternativeFaceType: BYTE?
+public var alternativeFaceType: BYTE?
 ```
 
 ### `alternativeFaceNameLength`
 
 ``` swift
-var alternativeFaceNameLength: WORD?
+public var alternativeFaceNameLength: WORD?
 ```
 
 ### `alternativeFaceName`
 
 ``` swift
-var alternativeFaceName: String?
+public var alternativeFaceName: String?
 ```
 
 ### `faceTypeInfo`
 
 ``` swift
-var faceTypeInfo: [BYTE]?
+public var faceTypeInfo: [BYTE]?
 ```
 
 ### `defaultFaceNameLength`
 
 ``` swift
-var defaultFaceNameLength: WORD?
+public var defaultFaceNameLength: WORD?
 ```
 
 ### `defaultFaceName`
 
 ``` swift
-var defaultFaceName: String?
+public var defaultFaceName: String?
 ```

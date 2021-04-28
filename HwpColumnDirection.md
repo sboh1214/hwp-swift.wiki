@@ -1,7 +1,7 @@
 # HwpColumnDirection
 
 ``` swift
-public enum HwpColumnDirection
+public enum HwpColumnDirection: Int, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpColumnDirection
 왼쪽부터
 
 ``` swift
-case left
+case left = 0
 ```
 
 ### `right`
@@ -23,7 +23,7 @@ case left
 오른쪽부터
 
 ``` swift
-case right
+case right = 1
 ```
 
 ### `yang`
@@ -31,5 +31,5 @@ case right
 맞쪽
 
 ``` swift
-case yang
+case yang = 2
 ```

@@ -1,7 +1,7 @@
 # HwpBorderLineType
 
 ``` swift
-public enum HwpBorderLineType
+public enum HwpBorderLineType: Int, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpBorderLineType
 0:​ 없음
 
 ``` swift
-case none
+case none = 0
 ```
 
 ### `line`
@@ -23,7 +23,7 @@ case none
 1:​ 실선
 
 ``` swift
-case line
+case line = 1
 ```
 
 ### `dot`
@@ -31,7 +31,7 @@ case line
 2:​ 점선
 
 ``` swift
-case dot
+case dot = 2
 ```
 
 ### `thickLine`
@@ -39,7 +39,7 @@ case dot
 3:​ 굵은 실선(두꺼운 선)
 
 ``` swift
-case thickLine
+case thickLine = 3
 ```
 
 ### `loneDot`
@@ -47,7 +47,7 @@ case thickLine
 4:​ 파선(긴 점선)
 
 ``` swift
-case loneDot
+case loneDot = 4
 ```
 
 ### `oneDotOneLine`
@@ -55,7 +55,7 @@ case loneDot
 5:​ 일점쇄선 (-.-.-.-.)
 
 ``` swift
-case oneDotOneLine
+case oneDotOneLine = 5
 ```
 
 ### `twoDotsOneLine`
@@ -63,5 +63,5 @@ case oneDotOneLine
 6:​ 이점쇄선 (-..-..-..)
 
 ``` swift
-case twoDotsOneLine
+case twoDotsOneLine = 6
 ```

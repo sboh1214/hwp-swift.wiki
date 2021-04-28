@@ -1,7 +1,7 @@
 # HwpCharType
 
 ``` swift
-public enum HwpCharType
+public enum HwpCharType: String, Codable 
 ```
 
 ## Inheritance

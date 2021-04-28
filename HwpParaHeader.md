@@ -3,7 +3,7 @@
 문단 헤더
 
 ``` swift
-public struct HwpParaHeader: HwpFromDataWithVersion
+public struct HwpParaHeader: HwpFromDataWithVersion 
 ```
 
 Tag ID : HWPTAG\_PARA\_HEADER
@@ -11,7 +11,7 @@ Tag ID : HWPTAG\_PARA\_HEADER
 
 ## Inheritance
 
-`HwpFromDataWithVersion`
+[`HwpFromDataWithVersion`](./HwpFromDataWithVersion)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Tag ID : HWPTAG\_PARA\_HEADER
 if (nchars & 0x80000000) { nchars &= 0x7fffffff;}
 
 ``` swift
-let isLastInList: Bool
+public let isLastInList: Bool
 ```
 
 ### `charCount`
@@ -28,7 +28,7 @@ let isLastInList: Bool
 text(=chars)
 
 ``` swift
-let charCount: UInt32
+public let charCount: UInt32
 ```
 
 ### `controlMask`
@@ -36,7 +36,7 @@ let charCount: UInt32
 control mask
 
 ``` swift
-let controlMask: UInt32
+public let controlMask: UInt32
 ```
 
 (UINT32)(1\<\<ctrlch) 조합
@@ -47,7 +47,7 @@ ctrlch는 HwpCtrlAPI.Hwp 2.1 CtrlCh 참고
 문단 모양 아이디 참조값
 
 ``` swift
-let paraShapeId: UInt16
+public let paraShapeId: UInt16
 ```
 
 ### `paraStyleId`
@@ -55,7 +55,7 @@ let paraShapeId: UInt16
 문단 스타일 아이디 참조값
 
 ``` swift
-let paraStyleId: UInt8
+public let paraStyleId: UInt8
 ```
 
 ### `columnType`
@@ -63,7 +63,7 @@ let paraStyleId: UInt8
 단 나누기 종류
 
 ``` swift
-let columnType: UInt8
+public let columnType: UInt8
 ```
 
 ### `charShapeInfoCount`
@@ -71,7 +71,7 @@ let columnType: UInt8
 글자 모양 정보 수
 
 ``` swift
-let charShapeInfoCount: UInt16
+public let charShapeInfoCount: UInt16
 ```
 
 ### `rangeTagInfoCount`
@@ -79,7 +79,7 @@ let charShapeInfoCount: UInt16
 range tag 정보 수
 
 ``` swift
-let rangeTagInfoCount: UInt16
+public let rangeTagInfoCount: UInt16
 ```
 
 ### `alignInfoCount`
@@ -87,7 +87,7 @@ let rangeTagInfoCount: UInt16
 각 줄에 대한 align에 대한 정보 수
 
 ``` swift
-let alignInfoCount: UInt16
+public let alignInfoCount: UInt16
 ```
 
 ### `paraId`
@@ -95,7 +95,8 @@ let alignInfoCount: UInt16
 문단 Instance ID (unique ID)
 
 ``` swift
-var paraId: UInt32
+@ExcludeEquatable
+    public var paraId: UInt32
 ```
 
 ### `isTraceChange`
@@ -103,5 +104,5 @@ var paraId: UInt32
 변경추적 병합 문단여부. (5.0.3.2 버전 이상)
 
 ``` swift
-var isTraceChange: UInt16?
+public var isTraceChange: UInt16?
 ```

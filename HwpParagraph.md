@@ -1,53 +1,53 @@
 # HwpParagraph
 
 ``` swift
-public struct HwpParagraph: HwpFromRecordWithVersion
+public struct HwpParagraph: HwpFromRecordWithVersion 
 ```
 
 ## Inheritance
 
-`HwpFromRecordWithVersion`
+[`HwpFromRecordWithVersion`](./HwpFromRecordWithVersion)
 
 ## Properties
 
 ### `paraHeader`
 
 ``` swift
-let paraHeader: HwpParaHeader
+public let paraHeader: HwpParaHeader
 ```
 
 ### `paraText`
 
 ``` swift
-var paraText: HwpParaText?
+public var paraText: HwpParaText?
 ```
 
 ### `paraCharShape`
 
 ``` swift
-var paraCharShape: HwpParaCharShape
+public var paraCharShape: HwpParaCharShape
 ```
 
 ### `paraLineSeg`
 
 ``` swift
-var paraLineSeg: HwpParaLineSeg
+public var paraLineSeg: HwpParaLineSeg
 ```
 
 ### `ctrlHeaderArray`
 
 ``` swift
-var ctrlHeaderArray: [HwpCtrlId]?
+public var ctrlHeaderArray: [HwpCtrlId]?
 ```
 
 ### `paraRangeTagArray`
 
 ``` swift
-var paraRangeTagArray: [HwpParaRangeTag]?
+public var paraRangeTagArray: [HwpParaRangeTag]?
 ```
 
 ### `listHeaderArray`
 
 ``` swift
-var listHeaderArray: [HwpListHeader]?
+public var listHeaderArray: [HwpListHeader]?
 ```

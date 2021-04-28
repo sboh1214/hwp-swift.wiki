@@ -3,14 +3,14 @@
 3.2.1. 파일 인식 정보
 
 ``` swift
-public struct HwpFileHeader: HwpFromData
+public struct HwpFileHeader: HwpFromData 
 ```
 
 한글의 문서 파일이라는 것을 나타내기 위해 ‘파일 인식 정보’가 저장된다.
 
 ## Inheritance
 
-`HwpFromData`
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -19,7 +19,7 @@ public struct HwpFileHeader: HwpFromData
 signature
 
 ``` swift
-var signature: String
+public var signature: String
 ```
 
 문서 파일은 "HWP Document File"
@@ -27,19 +27,19 @@ var signature: String
 ### `version`
 
 ``` swift
-var version: HwpVersion
+public var version: HwpVersion
 ```
 
 ### `fileProperty`
 
 ``` swift
-var fileProperty: HwpFileProperty
+public var fileProperty: HwpFileProperty
 ```
 
 ### `fileLicense`
 
 ``` swift
-var fileLicense: HwpFileLicense
+public var fileLicense: HwpFileLicense
 ```
 
 ### `encryptVersion`
@@ -47,7 +47,7 @@ var fileLicense: HwpFileLicense
 EncryptVersion
 
 ``` swift
-var encryptVersion: UInt32
+public var encryptVersion: UInt32
 ```
 
   - 0 : None
@@ -65,5 +65,5 @@ var encryptVersion: UInt32
 공공누리 Korea Open Government License
 
 ``` swift
-var koreaOpenLicense: UInt8
+public var koreaOpenLicense: UInt8
 ```

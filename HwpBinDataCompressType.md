@@ -1,7 +1,7 @@
 # HwpBinDataCompressType
 
 ``` swift
-public enum HwpBinDataCompressType
+public enum HwpBinDataCompressType: Int, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpBinDataCompressType
 스토리지의 디폴트 모드 따라감
 
 ``` swift
-case followStorage
+case followStorage = 0x0
 ```
 
 ### `always`
@@ -23,7 +23,7 @@ case followStorage
 무조건 압축
 
 ``` swift
-case always
+case always = 0x1
 ```
 
 ### `never`
@@ -31,5 +31,5 @@ case always
 무조건 압축하지 않음
 
 ``` swift
-case never
+case never = 0x2
 ```

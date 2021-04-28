@@ -1,7 +1,7 @@
 # HwpColor
 
 ``` swift
-public struct HwpColor: HwpPrimitive
+public struct HwpColor: HwpPrimitive 
 ```
 
 ## Inheritance
@@ -10,22 +10,16 @@ public struct HwpColor: HwpPrimitive
 
 ## Initializers
 
-### `init()`
-
-``` swift
-internal init()
-```
-
 ### `init(_:)`
 
 ``` swift
-init(_ data: COLORREF)
+init(_ data: COLORREF) 
 ```
 
 ### `init(_:_:_:)`
 
 ``` swift
-init(_ red: Int, _ green: Int, _ blue: Int)
+init(_ red: Int, _ green: Int, _ blue: Int) 
 ```
 
 ## Properties
@@ -33,19 +27,19 @@ init(_ red: Int, _ green: Int, _ blue: Int)
 ### `red`
 
 ``` swift
-let red: Int
+public let red: Int
 ```
 
 ### `green`
 
 ``` swift
-let green: Int
+public let green: Int
 ```
 
 ### `blue`
 
 ``` swift
-let blue: Int
+public let blue: Int
 ```
 
 ### `cgColor`
@@ -55,7 +49,8 @@ let blue: Int
 <dd>
 
 ``` swift
-var cgColor: CGColor
+@available(iOS 13.0, *)
+        var cgColor: CGColor 
 ```
 
 </dd>
@@ -68,7 +63,7 @@ var cgColor: CGColor
 <dd>
 
 ``` swift
-var uiColor: UIColor
+var uiColor: UIColor 
 ```
 
 </dd>
@@ -81,7 +76,7 @@ var uiColor: UIColor
 <dd>
 
 ``` swift
-var nsColor: NSColor
+var nsColor: NSColor 
 ```
 
 </dd>
@@ -96,7 +91,8 @@ var nsColor: NSColor
 <dd>
 
 ``` swift
-@available(iOS 13.0, OSX 10.15, *) func color(colorSpace: Color.RGBColorSpace = .sRGB) -> Color
+@available(iOS 13.0, OSX 10.15, *)
+        func color(colorSpace: Color.RGBColorSpace = .sRGB) -> Color 
 ```
 
 </dd>

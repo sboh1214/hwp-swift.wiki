@@ -1,7 +1,7 @@
 # HwpStreamName
 
 ``` swift
-public enum HwpStreamName
+public enum HwpStreamName: String 
 ```
 
 ## Inheritance
@@ -13,35 +13,35 @@ public enum HwpStreamName
 ### `fileHeader`
 
 ``` swift
-case fileHeader
+case fileHeader = "FileHeader"
 ```
 
 ### `docInfo`
 
 ``` swift
-case docInfo
+case docInfo = "DocInfo"
 ```
 
 ### `bodyText`
 
 ``` swift
-case bodyText
+case bodyText = "BodyText"
 ```
 
 ### `summary`
 
 ``` swift
-case summary
+case summary = "\005HwpSummaryInformation"
 ```
 
 ### `previewText`
 
 ``` swift
-case previewText
+case previewText = "PrvText"
 ```
 
 ### `previewImage`
 
 ``` swift
-case previewImage
+case previewImage = "PrvImage"
 ```

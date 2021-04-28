@@ -3,14 +3,14 @@
 레이아웃 호환성
 
 ``` swift
-public struct HwpLayoutCompatibility: HwpFromData
+public struct HwpLayoutCompatibility: HwpFromData 
 ```
 
 Tag ID : HWPTAG\_LAYOUT\_COMPATIBILITY
 
 ## Inheritance
 
-`HwpFromData`
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -19,7 +19,7 @@ Tag ID : HWPTAG\_LAYOUT\_COMPATIBILITY
 글자 단위 서식
 
 ``` swift
-let char: UInt32
+public let char: UInt32
 ```
 
 ### `paragraph`
@@ -27,7 +27,7 @@ let char: UInt32
 문단 단위 서식
 
 ``` swift
-let paragraph: UInt32
+public let paragraph: UInt32
 ```
 
 ### `section`
@@ -35,7 +35,7 @@ let paragraph: UInt32
 구역 단위 서식
 
 ``` swift
-let section: UInt32
+public let section: UInt32
 ```
 
 ### `object`
@@ -43,7 +43,7 @@ let section: UInt32
 개체 단위 서식
 
 ``` swift
-let object: UInt32
+public let object: UInt32
 ```
 
 ### `field`
@@ -51,5 +51,5 @@ let object: UInt32
 필드 단위 서식
 
 ``` swift
-let field: UInt32
+public let field: UInt32
 ```

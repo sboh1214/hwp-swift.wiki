@@ -3,14 +3,14 @@
 문단의 글자 모양
 
 ``` swift
-public struct HwpParaCharShape: HwpFromData
+public struct HwpParaCharShape: HwpFromData 
 ```
 
 Tag ID : HWPTAG\_PARA\_CHAR\_SHAPE
 
 ## Inheritance
 
-`HwpFromData`
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -19,7 +19,7 @@ Tag ID : HWPTAG\_PARA\_CHAR\_SHAPE
 글자 모양이 바뀌는 시작 위치
 
 ``` swift
-var startingIndex: [UInt32]
+public var startingIndex: [UInt32]
 ```
 
 ### `shapeId`
@@ -27,5 +27,5 @@ var startingIndex: [UInt32]
 글자 모양 ID
 
 ``` swift
-var shapeId: [UInt32]
+public var shapeId: [UInt32]
 ```

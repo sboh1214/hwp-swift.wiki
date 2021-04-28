@@ -3,10 +3,14 @@
 탭 정의
 
 ``` swift
-public struct HwpTabDef
+public struct HwpTabDef 
 ```
 
 Tag ID : HWPTAG\_TAB\_DEF
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -15,7 +19,7 @@ Tag ID : HWPTAG\_TAB\_DEF
 속성
 
 ``` swift
-let property: UInt32
+public let property: UInt32
 ```
 
 ### `count`
@@ -23,11 +27,11 @@ let property: UInt32
 count
 
 ``` swift
-let count: Int32
+public let count: Int32
 ```
 
 ### `tabInfoArray`
 
 ``` swift
-var tabInfoArray: [HwpTabInfo]
+public var tabInfoArray: [HwpTabInfo]
 ```

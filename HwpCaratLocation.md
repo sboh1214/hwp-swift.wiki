@@ -3,12 +3,12 @@
 문서 내 캐럿의 위치 정보
 
 ``` swift
-public struct HwpCaratLocation: HwpFromData
+public struct HwpCaratLocation: HwpFromData 
 ```
 
 ## Inheritance
 
-`HwpFromData`
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -17,7 +17,7 @@ public struct HwpCaratLocation: HwpFromData
 리스트 아이디
 
 ``` swift
-var listId: UInt32
+public var listId: UInt32
 ```
 
 ### `paragraphId`
@@ -25,7 +25,7 @@ var listId: UInt32
 문단 아이디
 
 ``` swift
-var paragraphId: UInt32
+public var paragraphId: UInt32
 ```
 
 ### `charIndex`
@@ -33,5 +33,5 @@ var paragraphId: UInt32
 문단 내에서의 글자 단위 위치
 
 ``` swift
-var charIndex: UInt32
+public var charIndex: UInt32
 ```

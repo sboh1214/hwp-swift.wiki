@@ -3,7 +3,7 @@
 테두리선 종류
 
 ``` swift
-public enum HwpBorderType
+public enum HwpBorderType: Int 
 ```
 
 ## Inheritance

@@ -1,7 +1,7 @@
 # HwpShadowType
 
 ``` swift
-public enum HwpShadowType
+public enum HwpShadowType: Int, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpShadowType
 0:​ 없음
 
 ``` swift
-case none
+case none = 0
 ```
 
 ### `discontinuous`
@@ -23,7 +23,7 @@ case none
 1:​ 비연속
 
 ``` swift
-case discontinuous
+case discontinuous = 1
 ```
 
 ### `continuous`
@@ -31,5 +31,5 @@ case discontinuous
 2:​ 연속
 
 ``` swift
-case continuous
+case continuous = 2
 ```

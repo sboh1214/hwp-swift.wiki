@@ -87,3 +87,18 @@
   - [WORD](./WORD)
 
 </details>
+
+<details>
+<summary>Operators</summary>
+
+  - [^^](./%5E%5E)
+
+</details>
+
+<details>
+<summary>Extensions</summary>
+
+  - [Array](./Array)
+  - [Character](./Character)
+
+</details>

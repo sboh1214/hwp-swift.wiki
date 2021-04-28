@@ -1,13 +1,17 @@
 # HwpForbiddenChar
 
 ``` swift
-public struct HwpForbiddenChar
+public struct HwpForbiddenChar 
 ```
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
 ### `data`
 
 ``` swift
-let data: Data
+public let data: Data
 ```

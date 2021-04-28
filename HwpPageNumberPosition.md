@@ -3,8 +3,12 @@
 4.3.10.9. 쪽 번호 위치
 
 ``` swift
-public struct HwpPageNumberPosition
+public struct HwpPageNumberPosition 
 ```
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -13,7 +17,7 @@ public struct HwpPageNumberPosition
 속성
 
 ``` swift
-var property: UInt32
+public var property: UInt32
 ```
 
 ### `userSymbol`
@@ -21,7 +25,7 @@ var property: UInt32
 사용자 기호
 
 ``` swift
-var userSymbol: WCHAR
+public var userSymbol: WCHAR
 ```
 
 ### `headDecoration`
@@ -29,7 +33,7 @@ var userSymbol: WCHAR
 앞 장식 문자
 
 ``` swift
-var headDecoration: WCHAR
+public var headDecoration: WCHAR
 ```
 
 ### `tailDecoration`
@@ -37,7 +41,7 @@ var headDecoration: WCHAR
 뒤 장식 문자
 
 ``` swift
-var tailDecoration: WCHAR
+public var tailDecoration: WCHAR
 ```
 
 ### `unused`
@@ -45,7 +49,7 @@ var tailDecoration: WCHAR
 항상 "-"
 
 ``` swift
-var unused: WCHAR
+public var unused: WCHAR
 ```
 
 ### `unknown`
@@ -53,5 +57,5 @@ var unused: WCHAR
 unknown
 
 ``` swift
-var unknown: UInt32
+public var unknown: UInt32
 ```

@@ -1,7 +1,7 @@
 # HwpBinDataState
 
 ``` swift
-public enum HwpBinDataState
+public enum HwpBinDataState: Int, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpBinDataState
 아직 access 된 적이 없는 상태
 
 ``` swift
-case never
+case never = 0x0
 ```
 
 ### `successed`
@@ -23,7 +23,7 @@ case never
 access에 성공하여 파일을 찾은 상태
 
 ``` swift
-case successed
+case successed = 0x1
 ```
 
 ### `failed`
@@ -31,7 +31,7 @@ case successed
 access가 실패한 에러 상태
 
 ``` swift
-case failed
+case failed = 0x2
 ```
 
 ### `ignored`
@@ -39,5 +39,5 @@ case failed
 링크 access가 실패했으나 무시된 상태
 
 ``` swift
-case ignored
+case ignored = 0x3
 ```

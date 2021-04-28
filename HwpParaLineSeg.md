@@ -3,7 +3,7 @@
 문단의 레이아웃
 
 ``` swift
-public struct HwpParaLineSeg: HwpFromData
+public struct HwpParaLineSeg: HwpFromData 
 ```
 
 Tag ID : HWPTAG\_PARA\_LINE\_SEG
@@ -11,12 +11,12 @@ Tag ID : HWPTAG\_PARA\_LINE\_SEG
 
 ## Inheritance
 
-`HwpFromData`
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
 ### `paraLineSegInternalArray`
 
 ``` swift
-var paraLineSegInternalArray: [HwpParaLineSegInternal]
+public var paraLineSegInternalArray: [HwpParaLineSegInternal]
 ```

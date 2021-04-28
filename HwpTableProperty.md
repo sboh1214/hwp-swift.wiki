@@ -1,8 +1,12 @@
 # HwpTableProperty
 
 ``` swift
-public struct HwpTableProperty
+public struct HwpTableProperty 
 ```
+
+## Inheritance
+
+[`HwpFromDataWithVersion`](./HwpFromDataWithVersion)
 
 ## Properties
 
@@ -11,7 +15,7 @@ public struct HwpTableProperty
 속성
 
 ``` swift
-var property: UInt32
+public var property: UInt32
 ```
 
 ### `rowCount`
@@ -19,7 +23,7 @@ var property: UInt32
 RowCount
 
 ``` swift
-var rowCount: UInt16
+public var rowCount: UInt16
 ```
 
 ### `columnCount`
@@ -27,7 +31,7 @@ var rowCount: UInt16
 nCols
 
 ``` swift
-var columnCount: UInt16
+public var columnCount: UInt16
 ```
 
 ### `cellSpacing`
@@ -35,7 +39,7 @@ var columnCount: UInt16
 CellSpacing
 
 ``` swift
-var cellSpacing: HWPUNIT16
+public var cellSpacing: HWPUNIT16
 ```
 
 ### `leftInnerMargin`
@@ -43,7 +47,7 @@ var cellSpacing: HWPUNIT16
 왼쪽 여백
 
 ``` swift
-var leftInnerMargin: HWPUNIT16
+public var leftInnerMargin: HWPUNIT16
 ```
 
 ### `rightInnerMargin`
@@ -51,7 +55,7 @@ var leftInnerMargin: HWPUNIT16
 오른쪽 여백
 
 ``` swift
-var rightInnerMargin: HWPUNIT16
+public var rightInnerMargin: HWPUNIT16
 ```
 
 ### `topInnerMargin`
@@ -59,7 +63,7 @@ var rightInnerMargin: HWPUNIT16
 위쪽 여백
 
 ``` swift
-var topInnerMargin: HWPUNIT16
+public var topInnerMargin: HWPUNIT16
 ```
 
 ### `bottomInnerMargin`
@@ -67,7 +71,7 @@ var topInnerMargin: HWPUNIT16
 아래쪽 여백
 
 ``` swift
-var bottomInnerMargin: HWPUNIT16
+public var bottomInnerMargin: HWPUNIT16
 ```
 
 ### `rowSize`
@@ -75,7 +79,7 @@ var bottomInnerMargin: HWPUNIT16
 Row Size
 
 ``` swift
-var rowSize: [BYTE]
+public var rowSize: [BYTE]
 ```
 
 ### `borderFillId`
@@ -83,7 +87,7 @@ var rowSize: [BYTE]
 Border Fill ID
 
 ``` swift
-var borderFillId: UInt16
+public var borderFillId: UInt16
 ```
 
 ### `validZoneInfoSize`
@@ -91,7 +95,7 @@ var borderFillId: UInt16
 Valid Zone Info Size
 
 ``` swift
-var validZoneInfoSize: UInt16?
+public var validZoneInfoSize: UInt16?
 ```
 
 (5.0.1.0 이상)
@@ -101,7 +105,7 @@ var validZoneInfoSize: UInt16?
 영역 속성
 
 ``` swift
-var zonePropertyArray: [HwpZoneProperty]?
+public var zonePropertyArray: [HwpZoneProperty]?
 ```
 
 (5.0.1.0 이상)

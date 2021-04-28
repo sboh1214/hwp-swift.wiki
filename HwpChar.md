@@ -1,7 +1,7 @@
 # HwpChar
 
 ``` swift
-public struct HwpChar: HwpPrimitive
+public struct HwpChar: HwpPrimitive 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public struct HwpChar: HwpPrimitive
 ### `type`
 
 ``` swift
-let type: HwpCharType
+public let type: HwpCharType
 ```
 
 ### `value`
 
 ``` swift
-let value: WCHAR
+public let value: WCHAR
 ```

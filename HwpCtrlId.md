@@ -1,7 +1,7 @@
 # HwpCtrlId
 
 ``` swift
-public enum HwpCtrlId
+public enum HwpCtrlId 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public enum HwpCtrlId
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Enumeration Cases
@@ -21,37 +21,37 @@ public init(from decoder: Decoder) throws
 ### `table`
 
 ``` swift
-case table(: HwpTable)
+case table(HwpTable)
 ```
 
 ### `genShapeObject`
 
 ``` swift
-case genShapeObject(: HwpGenShapeObject)
+case genShapeObject(HwpGenShapeObject)
 ```
 
 ### `section`
 
 ``` swift
-case section(: HwpSectionDef)
+case section(HwpSectionDef)
 ```
 
 ### `column`
 
 ``` swift
-case column(: HwpColumn)
+case column(HwpColumn)
 ```
 
 ### `pageNumberPosition`
 
 ``` swift
-case pageNumberPosition(: HwpPageNumberPosition)
+case pageNumberPosition(HwpPageNumberPosition)
 ```
 
 ### `notImplemented`
 
 ``` swift
-case notImplemented(: HwpCtrlHeader)
+case notImplemented(HwpCtrlHeader)
 ```
 
 ## Methods
@@ -59,5 +59,5 @@ case notImplemented(: HwpCtrlHeader)
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```

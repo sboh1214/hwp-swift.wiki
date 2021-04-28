@@ -1,31 +1,35 @@
 # HwpColumnProperty
 
 ``` swift
-public struct HwpColumnProperty
+public struct HwpColumnProperty 
 ```
+
+## Inheritance
+
+[`HwpFromUInt`](./HwpFromUInt)
 
 ## Properties
 
 ### `type`
 
 ``` swift
-var type: HwpColumnType
+public var type: HwpColumnType
 ```
 
 ### `count`
 
 ``` swift
-var count: Int
+public var count: Int
 ```
 
 ### `direction`
 
 ``` swift
-var direction: HwpColumnDirection
+public var direction: HwpColumnDirection
 ```
 
 ### `isSameWidth`
 
 ``` swift
-var isSameWidth: Bool
+public var isSameWidth: Bool
 ```

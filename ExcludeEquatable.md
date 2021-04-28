@@ -1,7 +1,8 @@
 # ExcludeEquatable
 
 ``` swift
-@propertyWrapper public struct ExcludeEquatable<Value: HwpPrimitive>: HwpPrimitive
+@propertyWrapper
+public struct ExcludeEquatable<Value: HwpPrimitive>: HwpPrimitive 
 ```
 
 ## Inheritance
@@ -13,7 +14,7 @@
 ### `init(wrappedValue:)`
 
 ``` swift
-public init(wrappedValue: Value)
+public init(wrappedValue: Value) 
 ```
 
 ## Properties
@@ -21,13 +22,13 @@ public init(wrappedValue: Value)
 ### `wrappedValue`
 
 ``` swift
-var wrappedValue: Value
+public var wrappedValue: Value
 ```
 
-## Methods
+## Operators
 
-### `==(_:_:)`
+### `==`
 
 ``` swift
-public static func ==(_: ExcludeEquatable<Value>, _: ExcludeEquatable<Value>) -> Bool
+public static func == (_: ExcludeEquatable<Value>, _: ExcludeEquatable<Value>) -> Bool 
 ```

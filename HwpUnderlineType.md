@@ -1,7 +1,7 @@
 # HwpUnderlineType
 
 ``` swift
-public enum HwpUnderlineType
+public enum HwpUnderlineType: Int, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpUnderlineType
 0:​ 없음
 
 ``` swift
-case none
+case none = 0
 ```
 
 ### `under`
@@ -23,7 +23,7 @@ case none
 1:​ 글자 아래
 
 ``` swift
-case under
+case under = 1
 ```
 
 ### `above`
@@ -31,5 +31,5 @@ case under
 3:​ 글자 위
 
 ``` swift
-case above
+case above = 2
 ```

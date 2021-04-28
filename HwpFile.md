@@ -1,7 +1,7 @@
 # HwpFile
 
 ``` swift
-public struct HwpFile: HwpPrimitive
+public struct HwpFile: HwpPrimitive 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct HwpFile: HwpPrimitive
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ### `init(fromPath:)`
 
 ``` swift
-public init(fromPath filePath: String) throws
+public init(fromPath filePath: String) throws 
 ```
 
 ### `init(fromWrapper:)`
@@ -29,7 +29,7 @@ public init(fromPath filePath: String) throws
 <dd>
 
 ``` swift
-public init(fromWrapper fileWrapper: FileWrapper) throws
+public init(fromWrapper fileWrapper: FileWrapper) throws 
 ```
 
 </dd>
@@ -40,23 +40,23 @@ public init(fromWrapper fileWrapper: FileWrapper) throws
 ### `fileHeader`
 
 ``` swift
-let fileHeader: HwpFileHeader
+public let fileHeader: HwpFileHeader
 ```
 
 ### `docInfo`
 
 ``` swift
-let docInfo: HwpDocInfo
+public let docInfo: HwpDocInfo
 ```
 
 ### `sectionArray`
 
 ``` swift
-let sectionArray: [HwpSection]
+public let sectionArray: [HwpSection]
 ```
 
 ### `previewText`
 
 ``` swift
-let previewText: HwpPreviewText
+public let previewText: HwpPreviewText
 ```

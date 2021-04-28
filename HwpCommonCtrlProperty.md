@@ -3,7 +3,7 @@
 개체 공통 속성
 
 ``` swift
-public struct HwpCommonCtrlProperty: HwpPrimitive
+public struct HwpCommonCtrlProperty: HwpPrimitive 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public struct HwpCommonCtrlProperty: HwpPrimitive
 ctrl ID
 
 ``` swift
-var commonCtrlId: HwpCommonCtrlId
+public var commonCtrlId: HwpCommonCtrlId
 ```
 
 ### `property`
@@ -25,7 +25,7 @@ var commonCtrlId: HwpCommonCtrlId
 속성
 
 ``` swift
-var property: UInt32
+public var property: UInt32
 ```
 
 ### `verticalOffset`
@@ -33,7 +33,7 @@ var property: UInt32
 세로 오프셋 값
 
 ``` swift
-var verticalOffset: HWPUNIT
+public var verticalOffset: HWPUNIT
 ```
 
 ### `horizontalOffset`
@@ -41,7 +41,7 @@ var verticalOffset: HWPUNIT
 가로 오프셋 값
 
 ``` swift
-var horizontalOffset: HWPUNIT
+public var horizontalOffset: HWPUNIT
 ```
 
 ### `width`
@@ -49,7 +49,7 @@ var horizontalOffset: HWPUNIT
 width 오브젝트의 폭
 
 ``` swift
-var width: HWPUNIT
+public var width: HWPUNIT
 ```
 
 ### `height`
@@ -57,7 +57,7 @@ var width: HWPUNIT
 height 오브젝트의 높이
 
 ``` swift
-var height: HWPUNIT
+public var height: HWPUNIT
 ```
 
 ### `zOrder`
@@ -65,7 +65,7 @@ var height: HWPUNIT
 z-order
 
 ``` swift
-var zOrder: Int32
+public var zOrder: Int32
 ```
 
 ### `marginArray`
@@ -73,7 +73,7 @@ var zOrder: Int32
 오브젝트의 바깥 4방향 여백
 
 ``` swift
-var marginArray: [HWPUNIT16]
+public var marginArray: [HWPUNIT16]
 ```
 
 ### `instanceId`
@@ -81,7 +81,7 @@ var marginArray: [HWPUNIT16]
 문서 내 각 개체에 대한 고유 아이디(instance ID)
 
 ``` swift
-var instanceId: UInt32
+public var instanceId: UInt32
 ```
 
 ### `isDividablePage`
@@ -89,7 +89,7 @@ var instanceId: UInt32
 쪽나눔 방지 on(1) / off(0)
 
 ``` swift
-var isDividablePage: Bool
+public var isDividablePage: Bool
 ```
 
 ### `objectDescription`
@@ -97,5 +97,5 @@ var isDividablePage: Bool
 개체 설명문 글자
 
 ``` swift
-var objectDescription: String
+public var objectDescription: String
 ```

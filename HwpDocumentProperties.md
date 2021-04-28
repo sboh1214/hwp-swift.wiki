@@ -3,14 +3,14 @@
 문서 속성
 
 ``` swift
-public struct HwpDocumentProperties: HwpFromData
+public struct HwpDocumentProperties: HwpFromData 
 ```
 
 Tag ID : HWPTAG\_DOCUMENT\_PROPERTIES
 
 ## Inheritance
 
-`HwpFromData`
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -19,17 +19,17 @@ Tag ID : HWPTAG\_DOCUMENT\_PROPERTIES
 구역 개수
 
 ``` swift
-var sectionSize: UInt16
+public var sectionSize: UInt16
 ```
 
 ### `startingIndex`
 
 ``` swift
-let startingIndex: HwpStartingIndex
+public let startingIndex: HwpStartingIndex
 ```
 
 ### `caratLocation`
 
 ``` swift
-let caratLocation: HwpCaratLocation
+public let caratLocation: HwpCaratLocation
 ```

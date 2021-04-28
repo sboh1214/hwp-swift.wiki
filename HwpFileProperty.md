@@ -1,8 +1,12 @@
 # HwpFileProperty
 
 ``` swift
-public struct HwpFileProperty
+public struct HwpFileProperty 
 ```
+
+## Inheritance
+
+[`HwpFromUInt`](./HwpFromUInt)
 
 ## Properties
 
@@ -11,7 +15,7 @@ public struct HwpFileProperty
 압축 여부
 
 ``` swift
-var isCompressed: Bool
+public var isCompressed: Bool
 ```
 
 ### `isEncrypted`
@@ -19,7 +23,7 @@ var isCompressed: Bool
 암호 설정 여부
 
 ``` swift
-var isEncrypted: Bool
+public var isEncrypted: Bool
 ```
 
 ### `isDeploymentDocument`
@@ -27,7 +31,7 @@ var isEncrypted: Bool
 배포용 문서 여부
 
 ``` swift
-var isDeploymentDocument: Bool
+public var isDeploymentDocument: Bool
 ```
 
 ### `doesSaveScript`
@@ -35,7 +39,7 @@ var isDeploymentDocument: Bool
 스크립트 저장 여부
 
 ``` swift
-var doesSaveScript: Bool
+public var doesSaveScript: Bool
 ```
 
 ### `isDRMDocument`
@@ -43,7 +47,7 @@ var doesSaveScript: Bool
 DRM 보안 문서 여부
 
 ``` swift
-var isDRMDocument: Bool
+public var isDRMDocument: Bool
 ```
 
 ### `doesHaveXMLTemplate`
@@ -51,7 +55,7 @@ var isDRMDocument: Bool
 XMLTemplate 스토리지 존재 여부
 
 ``` swift
-var doesHaveXMLTemplate: Bool
+public var doesHaveXMLTemplate: Bool
 ```
 
 ### `doesHaveDocumentHistory`
@@ -59,7 +63,7 @@ var doesHaveXMLTemplate: Bool
 문서 이력 관리 존재 여부
 
 ``` swift
-var doesHaveDocumentHistory: Bool
+public var doesHaveDocumentHistory: Bool
 ```
 
 ### `doesHaveSignature`
@@ -67,7 +71,7 @@ var doesHaveDocumentHistory: Bool
 전자 서명 정보 존재 여부
 
 ``` swift
-var doesHaveSignature: Bool
+public var doesHaveSignature: Bool
 ```
 
 ### `doesEncryptAccreditedCertificate`
@@ -75,7 +79,7 @@ var doesHaveSignature: Bool
 공인 인증서 암호화 여부
 
 ``` swift
-var doesEncryptAccreditedCertificate: Bool
+public var doesEncryptAccreditedCertificate: Bool
 ```
 
 ### `doesSaveSpareSignature`
@@ -83,7 +87,7 @@ var doesEncryptAccreditedCertificate: Bool
 전자 서명 예비 저장 여부
 
 ``` swift
-var doesSaveSpareSignature: Bool
+public var doesSaveSpareSignature: Bool
 ```
 
 ### `isAccreditedCertificateDRMDocment`
@@ -91,7 +95,7 @@ var doesSaveSpareSignature: Bool
 공인 인증서 DRM 보안 문서 여부
 
 ``` swift
-var isAccreditedCertificateDRMDocment: Bool
+public var isAccreditedCertificateDRMDocment: Bool
 ```
 
 ### `isCCLDocument`
@@ -99,7 +103,7 @@ var isAccreditedCertificateDRMDocment: Bool
 CCL 문서 여부
 
 ``` swift
-var isCCLDocument: Bool
+public var isCCLDocument: Bool
 ```
 
 ### `doesOptimizeMobile`
@@ -107,7 +111,7 @@ var isCCLDocument: Bool
 모바일 최적화 여부
 
 ``` swift
-var doesOptimizeMobile: Bool
+public var doesOptimizeMobile: Bool
 ```
 
 ### `isPersonalInformationSecurityDocument`
@@ -115,7 +119,7 @@ var doesOptimizeMobile: Bool
 개인 정보 보안 문서 여부
 
 ``` swift
-var isPersonalInformationSecurityDocument: Bool
+public var isPersonalInformationSecurityDocument: Bool
 ```
 
 ### `isTracingChange`
@@ -123,7 +127,7 @@ var isPersonalInformationSecurityDocument: Bool
 변경 추적 문서 여부
 
 ``` swift
-var isTracingChange: Bool
+public var isTracingChange: Bool
 ```
 
 ### `isKOGLDocument`
@@ -131,7 +135,7 @@ var isTracingChange: Bool
 공공누리(KOGL) 저작권 문서
 
 ``` swift
-var isKOGLDocument: Bool
+public var isKOGLDocument: Bool
 ```
 
 ### `doesHaveVideoControl`
@@ -139,7 +143,7 @@ var isKOGLDocument: Bool
 비디오 컨트롤 포함 여부
 
 ``` swift
-var doesHaveVideoControl: Bool
+public var doesHaveVideoControl: Bool
 ```
 
 ### `doesHaveTOCFieldControl`
@@ -147,5 +151,5 @@ var doesHaveVideoControl: Bool
 차례 필드 컨트롤 포함 여부
 
 ``` swift
-var doesHaveTOCFieldControl: Bool
+public var doesHaveTOCFieldControl: Bool
 ```

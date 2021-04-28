@@ -3,10 +3,14 @@
 4.3.10.1.1. 용지 설정
 
 ``` swift
-public struct HwpPageDef
+public struct HwpPageDef 
 ```
 
 Tag ID : HWPTAG\_PAGE\_DEF
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -15,7 +19,7 @@ Tag ID : HWPTAG\_PAGE\_DEF
 용지 가로 크기
 
 ``` swift
-var width: HWPUNIT
+public var width: HWPUNIT
 ```
 
 ### `height`
@@ -23,7 +27,7 @@ var width: HWPUNIT
 용지 세로 크기
 
 ``` swift
-var height: HWPUNIT
+public var height: HWPUNIT
 ```
 
 ### `marginLeft`
@@ -31,7 +35,7 @@ var height: HWPUNIT
 왼쪽 여백
 
 ``` swift
-var marginLeft: HWPUNIT
+public var marginLeft: HWPUNIT
 ```
 
 ### `marginRight`
@@ -39,7 +43,7 @@ var marginLeft: HWPUNIT
 오른쪽 여백
 
 ``` swift
-var marginRight: HWPUNIT
+public var marginRight: HWPUNIT
 ```
 
 ### `marginTop`
@@ -47,7 +51,7 @@ var marginRight: HWPUNIT
 위 여백
 
 ``` swift
-var marginTop: HWPUNIT
+public var marginTop: HWPUNIT
 ```
 
 ### `marginBottom`
@@ -55,7 +59,7 @@ var marginTop: HWPUNIT
 아래 여백
 
 ``` swift
-var marginBottom: HWPUNIT
+public var marginBottom: HWPUNIT
 ```
 
 ### `marginHeader`
@@ -63,7 +67,7 @@ var marginBottom: HWPUNIT
 머리말 여백
 
 ``` swift
-var marginHeader: HWPUNIT
+public var marginHeader: HWPUNIT
 ```
 
 ### `marginFootnote`
@@ -71,7 +75,7 @@ var marginHeader: HWPUNIT
 꼬리말 여백
 
 ``` swift
-var marginFootnote: HWPUNIT
+public var marginFootnote: HWPUNIT
 ```
 
 ### `marginGutter`
@@ -79,7 +83,7 @@ var marginFootnote: HWPUNIT
 제본 여백
 
 ``` swift
-var marginGutter: HWPUNIT
+public var marginGutter: HWPUNIT
 ```
 
 ### `property`
@@ -87,5 +91,5 @@ var marginGutter: HWPUNIT
 속성
 
 ``` swift
-var property: UInt32
+public var property: UInt32
 ```

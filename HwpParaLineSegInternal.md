@@ -1,7 +1,7 @@
 # HwpParaLineSegInternal
 
 ``` swift
-public struct HwpParaLineSegInternal: HwpPrimitive
+public struct HwpParaLineSegInternal: HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public struct HwpParaLineSegInternal: HwpPrimitive
 텍스트 시작 위치
 
 ``` swift
-let textStartingIndex: UInt32
+public let textStartingIndex: UInt32
 ```
 
 ### `lineLocation`
@@ -23,7 +23,7 @@ let textStartingIndex: UInt32
 줄의 세로 위치
 
 ``` swift
-let lineLocation: Int32
+public let lineLocation: Int32
 ```
 
 ### `lineHeight`
@@ -31,7 +31,7 @@ let lineLocation: Int32
 줄의 높이
 
 ``` swift
-let lineHeight: Int32
+public let lineHeight: Int32
 ```
 
 ### `textHeight`
@@ -39,7 +39,7 @@ let lineHeight: Int32
 텍스트 부분의 높이
 
 ``` swift
-let textHeight: Int32
+public let textHeight: Int32
 ```
 
 ### `baselineDistance`
@@ -47,7 +47,7 @@ let textHeight: Int32
 줄의 세로 위치에서 베이스라인까지 거리
 
 ``` swift
-let baselineDistance: Int32
+public let baselineDistance: Int32
 ```
 
 ### `lineSpacing`
@@ -55,7 +55,7 @@ let baselineDistance: Int32
 줄간격
 
 ``` swift
-let lineSpacing: Int32
+public let lineSpacing: Int32
 ```
 
 ### `startingLocation`
@@ -63,7 +63,7 @@ let lineSpacing: Int32
 컬럼에서의 시작 위치
 
 ``` swift
-let startingLocation: Int32
+public let startingLocation: Int32
 ```
 
 ### `width`
@@ -71,7 +71,7 @@ let startingLocation: Int32
 세그먼트의 폭
 
 ``` swift
-let width: Int32
+public let width: Int32
 ```
 
 ### `property`
@@ -79,7 +79,7 @@ let width: Int32
 태그
 
 ``` swift
-let property: UInt32
+public let property: UInt32
 ```
 
   - bit 0 : 페이지의 첫 줄인지 여부

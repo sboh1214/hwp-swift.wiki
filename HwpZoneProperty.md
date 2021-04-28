@@ -1,8 +1,12 @@
 # HwpZoneProperty
 
 ``` swift
-public struct HwpZoneProperty
+public struct HwpZoneProperty 
 ```
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -11,7 +15,7 @@ public struct HwpZoneProperty
 시작 열 주소
 
 ``` swift
-var startColumnIndex: UInt16
+public var startColumnIndex: UInt16
 ```
 
 ### `startRowIndex`
@@ -19,7 +23,7 @@ var startColumnIndex: UInt16
 시작 행 주소
 
 ``` swift
-var startRowIndex: UInt16
+public var startRowIndex: UInt16
 ```
 
 ### `endColumnIndex`
@@ -27,7 +31,7 @@ var startRowIndex: UInt16
 끝 열 주소
 
 ``` swift
-var endColumnIndex: UInt16
+public var endColumnIndex: UInt16
 ```
 
 ### `endRowIndex`
@@ -35,7 +39,7 @@ var endColumnIndex: UInt16
 끝 행 주소
 
 ``` swift
-var endRowIndex: UInt16
+public var endRowIndex: UInt16
 ```
 
 ### `borderFillId`
@@ -43,5 +47,5 @@ var endRowIndex: UInt16
 테두리 채우기 ID
 
 ``` swift
-var borderFillId: UInt16
+public var borderFillId: UInt16
 ```

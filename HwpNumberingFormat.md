@@ -1,7 +1,7 @@
 # HwpNumberingFormat
 
 ``` swift
-public struct HwpNumberingFormat: HwpPrimitive
+public struct HwpNumberingFormat: HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public struct HwpNumberingFormat: HwpPrimitive
 속성
 
 ``` swift
-let property: [BYTE]
+public let property: [BYTE]
 ```
 
   - 주의\! : 잘못된 문서화
@@ -26,7 +26,7 @@ let property: [BYTE]
 번호 형식 길이
 
 ``` swift
-let formatLength: WORD
+public let formatLength: WORD
 ```
 
 ### `format`
@@ -34,7 +34,7 @@ let formatLength: WORD
 번호 형식.
 
 ``` swift
-let format: String
+public let format: String
 ```
 
 불릿 문단의 경우에는 사용되지 않는다. 문자열 내 특정 문자에 제어코드(^)를 붙임으로써 한글에서 표시되는 번호 문단 머리의 형식을 제어한다.

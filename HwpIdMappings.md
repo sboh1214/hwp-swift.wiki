@@ -3,10 +3,14 @@
 아이디 매핑 헤더
 
 ``` swift
-public struct HwpIdMappings
+public struct HwpIdMappings 
 ```
 
 Tag ID : HWPTAG\_ID\_MAPPINGS
+
+## Inheritance
+
+[`HwpFromRecordWithVersion`](./HwpFromRecordWithVersion)
 
 ## Properties
 
@@ -15,7 +19,7 @@ Tag ID : HWPTAG\_ID\_MAPPINGS
 메모 모양 (5.0.2.1 이상)
 
 ``` swift
-var memoShapeCount: Int32?
+public var memoShapeCount: Int32?
 ```
 
 ### `changeTraceCount`
@@ -23,7 +27,7 @@ var memoShapeCount: Int32?
 변경추적 (5.0.3.2 이상)
 
 ``` swift
-var changeTraceCount: Int32?
+public var changeTraceCount: Int32?
 ```
 
 ### `changeTraceUserCount`
@@ -31,7 +35,7 @@ var changeTraceCount: Int32?
 변경추적 사용자 (5.0.3.2 이상)
 
 ``` swift
-var changeTraceUserCount: Int32?
+public var changeTraceUserCount: Int32?
 ```
 
 ### `binDataArray`
@@ -39,7 +43,7 @@ var changeTraceUserCount: Int32?
 바이너리 데이터
 
 ``` swift
-var binDataArray: [HwpBinData]
+public var binDataArray: [HwpBinData]
 ```
 
 ### `faceNameKoreanArray`
@@ -47,7 +51,7 @@ var binDataArray: [HwpBinData]
 한글 글꼴
 
 ``` swift
-var faceNameKoreanArray: [HwpFaceName]
+public var faceNameKoreanArray: [HwpFaceName]
 ```
 
 ### `faceNameEnglishArray`
@@ -55,7 +59,7 @@ var faceNameKoreanArray: [HwpFaceName]
 영어 글꼴
 
 ``` swift
-var faceNameEnglishArray: [HwpFaceName]
+public var faceNameEnglishArray: [HwpFaceName]
 ```
 
 ### `faceNameChineseArray`
@@ -63,7 +67,7 @@ var faceNameEnglishArray: [HwpFaceName]
 한자 글꼴
 
 ``` swift
-var faceNameChineseArray: [HwpFaceName]
+public var faceNameChineseArray: [HwpFaceName]
 ```
 
 ### `faceNameJapaneseArray`
@@ -71,7 +75,7 @@ var faceNameChineseArray: [HwpFaceName]
 일어 글꼴
 
 ``` swift
-var faceNameJapaneseArray: [HwpFaceName]
+public var faceNameJapaneseArray: [HwpFaceName]
 ```
 
 ### `faceNameEtcArray`
@@ -79,7 +83,7 @@ var faceNameJapaneseArray: [HwpFaceName]
 기타 글꼴
 
 ``` swift
-var faceNameEtcArray: [HwpFaceName]
+public var faceNameEtcArray: [HwpFaceName]
 ```
 
 ### `faceNameSymbolArray`
@@ -87,7 +91,7 @@ var faceNameEtcArray: [HwpFaceName]
 기호 글꼴
 
 ``` swift
-var faceNameSymbolArray: [HwpFaceName]
+public var faceNameSymbolArray: [HwpFaceName]
 ```
 
 ### `faceNameUserArray`
@@ -95,7 +99,7 @@ var faceNameSymbolArray: [HwpFaceName]
 사용자 글꼴
 
 ``` swift
-var faceNameUserArray: [HwpFaceName]
+public var faceNameUserArray: [HwpFaceName]
 ```
 
 ### `borderFillArray`
@@ -103,7 +107,7 @@ var faceNameUserArray: [HwpFaceName]
 테두리/배경
 
 ``` swift
-var borderFillArray: [HwpBorderFill]
+public var borderFillArray: [HwpBorderFill]
 ```
 
 ### `charShapeArray`
@@ -111,7 +115,7 @@ var borderFillArray: [HwpBorderFill]
 글자 모양
 
 ``` swift
-var charShapeArray: [HwpCharShape]
+public var charShapeArray: [HwpCharShape]
 ```
 
 ### `tabDefArray`
@@ -119,7 +123,7 @@ var charShapeArray: [HwpCharShape]
 탭 정의
 
 ``` swift
-var tabDefArray: [HwpTabDef]
+public var tabDefArray: [HwpTabDef]
 ```
 
 ### `numberingArray`
@@ -127,7 +131,7 @@ var tabDefArray: [HwpTabDef]
 문단 번호
 
 ``` swift
-var numberingArray: [HwpNumbering]
+public var numberingArray: [HwpNumbering]
 ```
 
 ### `bulletArray`
@@ -135,7 +139,7 @@ var numberingArray: [HwpNumbering]
 글머리표
 
 ``` swift
-var bulletArray: [HwpBullet]
+public var bulletArray: [HwpBullet]
 ```
 
 ### `paraShapeArray`
@@ -143,7 +147,7 @@ var bulletArray: [HwpBullet]
 문단 모양
 
 ``` swift
-var paraShapeArray: [HwpParaShape]
+public var paraShapeArray: [HwpParaShape]
 ```
 
 ### `styleArray`
@@ -151,7 +155,7 @@ var paraShapeArray: [HwpParaShape]
 스타일
 
 ``` swift
-var styleArray: [HwpStyle]
+public var styleArray: [HwpStyle]
 ```
 
 ### `forbiddenCharArray`
@@ -159,7 +163,7 @@ var styleArray: [HwpStyle]
 금칙처리문자
 
 ``` swift
-var forbiddenCharArray: [HwpForbiddenChar]
+public var forbiddenCharArray: [HwpForbiddenChar]
 ```
 
 NOTE : 문서화되어있지 않음

@@ -7,6 +7,16 @@
     테두리선 종류
   - [HwpStreamName](./HwpStreamName)
   - [HwpError](./HwpError)
+  - [HwpBinDataType](./HwpBinDataType)
+  - [HwpBinDataCompressType](./HwpBinDataCompressType)
+  - [HwpBinDataState](./HwpBinDataState)
+  - [HwpUnderlineType](./HwpUnderlineType)
+  - [HwpBorderLineType](./HwpBorderLineType)
+  - [HwpShadowType](./HwpShadowType)
+  - [HwpEmphasisType](./HwpEmphasisType)
+  - [HwpColumnType](./HwpColumnType)
+  - [HwpColumnDirection](./HwpColumnDirection)
+  - [HwpCharType](./HwpCharType)
   - [HwpFile](./HwpFile)
   - [HwpCompatibleDocument](./HwpCompatibleDocument):
     호환 문서
@@ -17,16 +27,9 @@
   - [HwpBinData](./HwpBinData):
     그림, OLE 등의 바이너리 데이터 아이템에 대한 정보
   - [HwpBinDataProperty](./HwpBinDataProperty)
-  - [HwpBinDataType](./HwpBinDataType)
-  - [HwpBinDataCompressType](./HwpBinDataCompressType)
-  - [HwpBinDataState](./HwpBinDataState)
   - [HwpCharShape](./HwpCharShape):
     글자 모양
   - [HwpCharShapeProperty](./HwpCharShapeProperty)
-  - [HwpUnderlineType](./HwpUnderlineType)
-  - [HwpBorderLineType](./HwpBorderLineType)
-  - [HwpShadowType](./HwpShadowType)
-  - [HwpEmphasisType](./HwpEmphasisType)
   - [HwpBorderFill](./HwpBorderFill):
     테두리/배경
   - [HwpBullet](./HwpBullet):
@@ -55,8 +58,6 @@
     파일 버전. 0xMMnnPPrr의 형태(예 5.0.3.0)
   - [HwpColumn](./HwpColumn)
   - [HwpColumnProperty](./HwpColumnProperty)
-  - [HwpColumnType](./HwpColumnType)
-  - [HwpColumnDirection](./HwpColumnDirection)
   - [HwpCommonCtrlProperty](./HwpCommonCtrlProperty):
     개체 공통 속성
   - [HwpGenShapeObject](./HwpGenShapeObject)
@@ -74,7 +75,6 @@
   - [HwpTableProperty](./HwpTableProperty)
   - [HwpZoneProperty](./HwpZoneProperty)
   - [HwpChar](./HwpChar)
-  - [HwpCharType](./HwpCharType)
   - [HwpCtrlHeader](./HwpCtrlHeader)
   - [HwpListHeader](./HwpListHeader):
     문단 리스트 헤더
@@ -122,3 +122,12 @@
     INT16 과 같다.
   - [COLORREF](./COLORREF):
     RGB값(0x00bbggrr)을 십진수로 표시
+
+# Operators
+
+  - [^^](./%5E%5E)
+
+# Extensions
+
+  - [Array](./Array)
+  - [Character](./Character)

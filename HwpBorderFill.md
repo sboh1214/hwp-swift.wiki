@@ -3,10 +3,14 @@
 테두리/배경
 
 ``` swift
-public struct HwpBorderFill
+public struct HwpBorderFill 
 ```
 
 Tag ID : HWPTAG\_BORDER\_FILL
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -15,7 +19,7 @@ Tag ID : HWPTAG\_BORDER\_FILL
 속성
 
 ``` swift
-let property: UInt16
+public let property: UInt16
 ```
 
 ### `borderType`
@@ -23,7 +27,7 @@ let property: UInt16
 4방향 테두리선 종류
 
 ``` swift
-let borderType: [UInt8]
+public let borderType: [UInt8]
 ```
 
 ### `borderThickness`
@@ -31,7 +35,7 @@ let borderType: [UInt8]
 4방향 테두리선 굵기
 
 ``` swift
-let borderThickness: [UInt8]
+public let borderThickness: [UInt8]
 ```
 
 ### `borderColor`
@@ -39,7 +43,7 @@ let borderThickness: [UInt8]
 4방향 테두리선 색상
 
 ``` swift
-let borderColor: [HwpColor]
+public let borderColor: [HwpColor]
 ```
 
 ### `diagonalType`
@@ -47,7 +51,7 @@ let borderColor: [HwpColor]
 대각선 종류
 
 ``` swift
-let diagonalType: UInt8
+public let diagonalType: UInt8
 ```
 
 ### `diagonalThickness`
@@ -55,7 +59,7 @@ let diagonalType: UInt8
 대각선 굵기
 
 ``` swift
-let diagonalThickness: UInt8
+public let diagonalThickness: UInt8
 ```
 
 ### `diagonalColor`
@@ -63,7 +67,7 @@ let diagonalThickness: UInt8
 대각선 색깔
 
 ``` swift
-let diagonalColor: HwpColor
+public let diagonalColor: HwpColor
 ```
 
 ### `fillInfo`
@@ -71,5 +75,5 @@ let diagonalColor: HwpColor
 채우기 정보
 
 ``` swift
-let fillInfo: [BYTE]
+public let fillInfo: [BYTE]
 ```

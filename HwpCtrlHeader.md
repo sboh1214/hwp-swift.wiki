@@ -1,13 +1,17 @@
 # HwpCtrlHeader
 
 ``` swift
-public struct HwpCtrlHeader
+public struct HwpCtrlHeader 
 ```
+
+## Inheritance
+
+`HwpPrimitive`
 
 ## Properties
 
 ### `ctrlId`
 
 ``` swift
-var ctrlId: UInt32
+public var ctrlId: UInt32
 ```

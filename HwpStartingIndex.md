@@ -1,47 +1,47 @@
 # HwpStartingIndex
 
 ``` swift
-public struct HwpStartingIndex: HwpFromData
+public struct HwpStartingIndex: HwpFromData 
 ```
 
 ## Inheritance
 
-`HwpFromData`
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
 ### `page`
 
 ``` swift
-let page: UInt16
+public let page: UInt16
 ```
 
 ### `footnote`
 
 ``` swift
-let footnote: UInt16
+public let footnote: UInt16
 ```
 
 ### `endnote`
 
 ``` swift
-let endnote: UInt16
+public let endnote: UInt16
 ```
 
 ### `picture`
 
 ``` swift
-let picture: UInt16
+public let picture: UInt16
 ```
 
 ### `table`
 
 ``` swift
-let table: UInt16
+public let table: UInt16
 ```
 
 ### `equation`
 
 ``` swift
-let equation: UInt16
+public let equation: UInt16
 ```

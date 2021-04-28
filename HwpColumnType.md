@@ -1,7 +1,7 @@
 # HwpColumnType
 
 ``` swift
-public enum HwpColumnType
+public enum HwpColumnType: Int, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpColumnType
 일반 다단
 
 ``` swift
-case general
+case general = 0
 ```
 
 ### `div`
@@ -23,7 +23,7 @@ case general
 배분 다단
 
 ``` swift
-case div
+case div = 1
 ```
 
 ### `along`
@@ -31,5 +31,5 @@ case div
 평행 다단
 
 ``` swift
-case along
+case along = 2
 ```

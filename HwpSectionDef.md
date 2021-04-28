@@ -3,15 +3,19 @@
 구역 정의
 
 ``` swift
-public struct HwpSectionDef
+public struct HwpSectionDef 
 ```
+
+## Inheritance
+
+[`HwpFromRecordWithVersion`](./HwpFromRecordWithVersion)
 
 ## Properties
 
 ### `pageDef`
 
 ``` swift
-var pageDef: HwpPageDef
+public var pageDef: HwpPageDef
 ```
 
 ### `footNoteShape`
@@ -19,7 +23,7 @@ var pageDef: HwpPageDef
 각주 모양 정보
 
 ``` swift
-var footNoteShape: HwpFootnoteShape
+public var footNoteShape: HwpFootnoteShape
 ```
 
 ### `endNoteShape`
@@ -27,7 +31,7 @@ var footNoteShape: HwpFootnoteShape
 미주 모양 정보
 
 ``` swift
-var endNoteShape: HwpFootnoteShape
+public var endNoteShape: HwpFootnoteShape
 ```
 
 ### `pageBorderFillBoth`
@@ -35,7 +39,7 @@ var endNoteShape: HwpFootnoteShape
 양쪽 테두리/배경 정보
 
 ``` swift
-var pageBorderFillBoth: HwpPageBorderFill
+public var pageBorderFillBoth: HwpPageBorderFill
 ```
 
 ### `pageBorderFillEven`
@@ -43,7 +47,7 @@ var pageBorderFillBoth: HwpPageBorderFill
 짝수쪽 테두리/배경 정보
 
 ``` swift
-var pageBorderFillEven: HwpPageBorderFill
+public var pageBorderFillEven: HwpPageBorderFill
 ```
 
 ### `pageBorderFillOdd`
@@ -51,7 +55,7 @@ var pageBorderFillEven: HwpPageBorderFill
 홀수쪽 테두리/배경 정보
 
 ``` swift
-var pageBorderFillOdd: HwpPageBorderFill
+public var pageBorderFillOdd: HwpPageBorderFill
 ```
 
 ### `property`
@@ -59,7 +63,7 @@ var pageBorderFillOdd: HwpPageBorderFill
 속성
 
 ``` swift
-var property: UInt32
+public var property: UInt32
 ```
 
 ### `columnSpacing`
@@ -67,7 +71,7 @@ var property: UInt32
 동일한 페이지에서 서로 다른 단 사이의 간격
 
 ``` swift
-var columnSpacing: HWPUNIT16
+public var columnSpacing: HWPUNIT16
 ```
 
 ### `verticalLineAlign`
@@ -75,7 +79,7 @@ var columnSpacing: HWPUNIT16
 세로로 줄맞춤을 할지 여부
 
 ``` swift
-var verticalLineAlign: HWPUNIT16
+public var verticalLineAlign: HWPUNIT16
 ```
 
 0 = off, 1 - n = 간격을 HWPUNIT 단위로 지정
@@ -85,7 +89,7 @@ var verticalLineAlign: HWPUNIT16
 가로로 줄맞춤을 할지 여부
 
 ``` swift
-var horizontalLineAlign: HWPUNIT16
+public var horizontalLineAlign: HWPUNIT16
 ```
 
 0 = off, 1 - n = 간격을 HWPUNIT 단위로 지정
@@ -95,7 +99,7 @@ var horizontalLineAlign: HWPUNIT16
 기본 탭 간격
 
 ``` swift
-var defaultTabSpacing: HWPUNIT
+public var defaultTabSpacing: HWPUNIT
 ```
 
 hwpunit 또는 relative characters
@@ -105,7 +109,7 @@ hwpunit 또는 relative characters
 번호 문단 모양 ID
 
 ``` swift
-var numberParaShapeId: UInt16
+public var numberParaShapeId: UInt16
 ```
 
 ### `pageStartNumber`
@@ -113,7 +117,7 @@ var numberParaShapeId: UInt16
 쪽 번호
 
 ``` swift
-var pageStartNumber: UInt16
+public var pageStartNumber: UInt16
 ```
 
 (0 = 앞 구역에 이어, n = 임의의 번호로 시작)
@@ -123,7 +127,7 @@ var pageStartNumber: UInt16
 그림 번호
 
 ``` swift
-var pictureStartNumber: UInt16
+public var pictureStartNumber: UInt16
 ```
 
 (0 = 앞 구역에 이어, n = 임의의 번호로 시작)
@@ -133,7 +137,7 @@ var pictureStartNumber: UInt16
 표 번호
 
 ``` swift
-var tableStartNumber: UInt16
+public var tableStartNumber: UInt16
 ```
 
 (0 = 앞 구역에 이어, n = 임의의 번호로 시작)
@@ -143,7 +147,7 @@ var tableStartNumber: UInt16
 수식 번호
 
 ``` swift
-var equationNumber: UInt16
+public var equationNumber: UInt16
 ```
 
 (0 = 앞 구역에 이어, n = 임의의 번호로 시작)
@@ -153,7 +157,7 @@ var equationNumber: UInt16
 대표Language
 
 ``` swift
-var defaultLanguage: UInt16?
+public var defaultLanguage: UInt16?
 ```
 
 (Language값이 없으면(==0), Application에 지정된 Language)
@@ -164,5 +168,5 @@ var defaultLanguage: UInt16?
 unknown 12, 21bytes
 
 ``` swift
-var unknown: Data
+public var unknown: Data
 ```

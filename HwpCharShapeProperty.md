@@ -1,8 +1,12 @@
 # HwpCharShapeProperty
 
 ``` swift
-public struct HwpCharShapeProperty
+public struct HwpCharShapeProperty 
 ```
+
+## Inheritance
+
+[`HwpFromUInt`](./HwpFromUInt)
 
 ## Properties
 
@@ -11,7 +15,7 @@ public struct HwpCharShapeProperty
 기울임 여부
 
 ``` swift
-var isItalic: Bool
+public var isItalic: Bool
 ```
 
 ### `isBold`
@@ -19,7 +23,7 @@ var isItalic: Bool
 진하게 여부
 
 ``` swift
-var isBold: Bool
+public var isBold: Bool
 ```
 
 ### `underlineType`
@@ -27,7 +31,7 @@ var isBold: Bool
 밑줄 종류
 
 ``` swift
-var underlineType: HwpUnderlineType
+public var underlineType: HwpUnderlineType
 ```
 
 ### `underlineShape`
@@ -35,7 +39,7 @@ var underlineType: HwpUnderlineType
 밑줄 모양
 
 ``` swift
-var underlineShape: Int
+public var underlineShape: Int
 ```
 
 ### `borderlineType`
@@ -43,7 +47,7 @@ var underlineShape: Int
 외곽선 종류
 
 ``` swift
-var borderlineType: HwpBorderLineType
+public var borderlineType: HwpBorderLineType
 ```
 
 ### `shadowType`
@@ -51,7 +55,7 @@ var borderlineType: HwpBorderLineType
 그림자 종류
 
 ``` swift
-var shadowType: HwpShadowType
+public var shadowType: HwpShadowType
 ```
 
 ### `isRelief`
@@ -59,7 +63,7 @@ var shadowType: HwpShadowType
 양각 여부
 
 ``` swift
-var isRelief: Bool
+public var isRelief: Bool
 ```
 
 ### `isCounterRelief`
@@ -67,7 +71,7 @@ var isRelief: Bool
 음각 여부
 
 ``` swift
-var isCounterRelief: Bool
+public var isCounterRelief: Bool
 ```
 
 ### `isSuperscript`
@@ -75,7 +79,7 @@ var isCounterRelief: Bool
 위 첨자 여부
 
 ``` swift
-var isSuperscript: Bool
+public var isSuperscript: Bool
 ```
 
 ### `isSubscript`
@@ -83,7 +87,7 @@ var isSuperscript: Bool
 아래 첨자 여부
 
 ``` swift
-var isSubscript: Bool
+public var isSubscript: Bool
 ```
 
 ### `reserved`
@@ -91,7 +95,7 @@ var isSubscript: Bool
 Reserved
 
 ``` swift
-var reserved: Bool
+public var reserved: Bool
 ```
 
 ### `strikethrough`
@@ -99,7 +103,7 @@ var reserved: Bool
 취소선 여부
 
 ``` swift
-var strikethrough: Int
+public var strikethrough: Int
 ```
 
 ### `emphasisType`
@@ -107,7 +111,7 @@ var strikethrough: Int
 강조점 종류
 
 ``` swift
-var emphasisType: HwpEmphasisType
+public var emphasisType: HwpEmphasisType
 ```
 
 ### `doesAdjustBlank`
@@ -115,7 +119,7 @@ var emphasisType: HwpEmphasisType
 글꼴에 어울리는 빈칸 사용 여부
 
 ``` swift
-var doesAdjustBlank: Bool
+public var doesAdjustBlank: Bool
 ```
 
 ### `strikethroughShape`
@@ -123,7 +127,7 @@ var doesAdjustBlank: Bool
 취소선 모양
 
 ``` swift
-var strikethroughShape: Int
+public var strikethroughShape: Int
 ```
 
 ### `isKerning`
@@ -131,5 +135,5 @@ var strikethroughShape: Int
 Kerning 여부
 
 ``` swift
-var isKerning: Bool
+public var isKerning: Bool
 ```

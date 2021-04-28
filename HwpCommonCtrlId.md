@@ -1,7 +1,7 @@
 # HwpCommonCtrlId
 
 ``` swift
-public enum HwpCommonCtrlId
+public enum HwpCommonCtrlId: UInt32, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpCommonCtrlId
 tbl
 
 ``` swift
-case table
+case table = 1_952_607_264
 ```
 
 ### `line`
@@ -23,7 +23,7 @@ case table
 $lin
 
 ``` swift
-case line
+case line = 611_084_654
 ```
 
 ### `rectangle`
@@ -31,7 +31,7 @@ case line
 $lec
 
 ``` swift
-case rectangle
+case rectangle = 611_476_835
 ```
 
 ### `ellipse`
@@ -39,7 +39,7 @@ case rectangle
 $ell
 
 ``` swift
-case ellipse
+case ellipse = 610_626_668
 ```
 
 ### `arc`
@@ -47,7 +47,7 @@ case ellipse
 $arc
 
 ``` swift
-case arc
+case arc = 610_366_051
 ```
 
 ### `polygon`
@@ -55,7 +55,7 @@ case arc
 $pol
 
 ``` swift
-case polygon
+case polygon = 611_348_332
 ```
 
 ### `curve`
@@ -63,7 +63,7 @@ case polygon
 $cur
 
 ``` swift
-case curve
+case curve = 610_497_906
 ```
 
 ### `equation`
@@ -71,7 +71,7 @@ case curve
 equd
 
 ``` swift
-case equation
+case equation = 1_701_934_436
 ```
 
 ### `picture`
@@ -79,7 +79,7 @@ case equation
 $pic
 
 ``` swift
-case picture
+case picture = 611_346_787
 ```
 
 ### `ole`
@@ -87,7 +87,7 @@ case picture
 $ole
 
 ``` swift
-case ole
+case ole = 611_282_021
 ```
 
 ### `container`
@@ -95,7 +95,7 @@ case ole
 $con
 
 ``` swift
-case container
+case container = 610_496_366
 ```
 
 ### `genShapeObject`
@@ -104,5 +104,5 @@ gso
 NOTE:​ (@hahnlee) 공개된 문서에서 자세히 설명되어 있지는 않으나, 개채요소 설명에 따라 GenShapeObject로 추측됨
 
 ``` swift
-case genShapeObject
+case genShapeObject = 1_735_618_336
 ```

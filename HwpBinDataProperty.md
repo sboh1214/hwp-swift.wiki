@@ -1,8 +1,12 @@
 # HwpBinDataProperty
 
 ``` swift
-public struct HwpBinDataProperty
+public struct HwpBinDataProperty 
 ```
+
+## Inheritance
+
+[`HwpFromUInt`](./HwpFromUInt)
 
 ## Properties
 
@@ -11,7 +15,7 @@ public struct HwpBinDataProperty
 Type
 
 ``` swift
-var type: HwpBinDataType
+public var type: HwpBinDataType
 ```
 
 ### `compressType`
@@ -19,7 +23,7 @@ var type: HwpBinDataType
 압축
 
 ``` swift
-var compressType: HwpBinDataCompressType
+public var compressType: HwpBinDataCompressType
 ```
 
 ### `state`
@@ -27,5 +31,5 @@ var compressType: HwpBinDataCompressType
 상태
 
 ``` swift
-var state: HwpBinDataState
+public var state: HwpBinDataState
 ```

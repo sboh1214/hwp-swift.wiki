@@ -1,7 +1,7 @@
 # HwpBinDataType
 
 ``` swift
-public enum HwpBinDataType
+public enum HwpBinDataType: Int, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpBinDataType
 LINK. 그림 외부 파일 참조
 
 ``` swift
-case link
+case link = 0x0
 ```
 
 ### `embedding`
@@ -23,7 +23,7 @@ case link
 EMBEDDING. 그림 파일 포함
 
 ``` swift
-case embedding
+case embedding = 0x1
 ```
 
 ### `storage`
@@ -31,5 +31,5 @@ case embedding
 STORAGE. OLE 포함
 
 ``` swift
-case storage
+case storage = 0x2
 ```

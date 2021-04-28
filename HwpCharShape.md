@@ -3,10 +3,14 @@
 글자 모양
 
 ``` swift
-public struct HwpCharShape
+public struct HwpCharShape 
 ```
 
 Tag ID : HWPTAG\_CHAR\_SHAPE
+
+## Inheritance
+
+[`HwpFromDataWithVersion`](./HwpFromDataWithVersion)
 
 ## Properties
 
@@ -15,7 +19,7 @@ Tag ID : HWPTAG\_CHAR\_SHAPE
 언어별 글꼴 ID(FaceID) 참조 값
 
 ``` swift
-let faceId: [WORD]
+public let faceId: [WORD]
 ```
 
 ### `faceScaleX`
@@ -23,7 +27,7 @@ let faceId: [WORD]
 언어별 장평, 50%~200%(
 
 ``` swift
-let faceScaleX: [UInt8]
+public let faceScaleX: [UInt8]
 ```
 
 ### `faceSpacing`
@@ -31,7 +35,7 @@ let faceScaleX: [UInt8]
 언어별 자간, -50%~50%
 
 ``` swift
-let faceSpacing: [Int8]
+public let faceSpacing: [Int8]
 ```
 
 ### `faceRelativeSize`
@@ -39,7 +43,7 @@ let faceSpacing: [Int8]
 언어별 상대 크기, 10%~250%
 
 ``` swift
-let faceRelativeSize: [UInt8]
+public let faceRelativeSize: [UInt8]
 ```
 
 ### `faceLocation`
@@ -47,7 +51,7 @@ let faceRelativeSize: [UInt8]
 언어별 글자 위치, -100%~100%
 
 ``` swift
-let faceLocation: [Int8]
+public let faceLocation: [Int8]
 ```
 
 ### `baseSize`
@@ -55,7 +59,7 @@ let faceLocation: [Int8]
 기준 크기, 0pt~4096pt
 
 ``` swift
-let baseSize: Int32
+public let baseSize: Int32
 ```
 
 ### `property`
@@ -63,7 +67,7 @@ let baseSize: Int32
 속성
 
 ``` swift
-let property: HwpCharShapeProperty
+public let property: HwpCharShapeProperty
 ```
 
 ### `shadowIntervalX`
@@ -71,7 +75,7 @@ let property: HwpCharShapeProperty
 그림자 간격 X, -100%~100%
 
 ``` swift
-let shadowIntervalX: Int8
+public let shadowIntervalX: Int8
 ```
 
 ### `shadowIntervalY`
@@ -79,7 +83,7 @@ let shadowIntervalX: Int8
 그림자 간격 Y, -100%~100%
 
 ``` swift
-let shadowIntervalY: Int8
+public let shadowIntervalY: Int8
 ```
 
 ### `faceColor`
@@ -87,7 +91,7 @@ let shadowIntervalY: Int8
 글자 색
 
 ``` swift
-let faceColor: HwpColor
+public let faceColor: HwpColor
 ```
 
 ### `underlineColor`
@@ -95,7 +99,7 @@ let faceColor: HwpColor
 밑줄 색
 
 ``` swift
-let underlineColor: HwpColor
+public let underlineColor: HwpColor
 ```
 
 ### `shadeColor`
@@ -103,7 +107,7 @@ let underlineColor: HwpColor
 음영 색
 
 ``` swift
-let shadeColor: HwpColor
+public let shadeColor: HwpColor
 ```
 
 ### `shadowColor`
@@ -111,7 +115,7 @@ let shadeColor: HwpColor
 그림자 색
 
 ``` swift
-let shadowColor: HwpColor
+public let shadowColor: HwpColor
 ```
 
 ### `borderFillId`
@@ -119,7 +123,7 @@ let shadowColor: HwpColor
 글자 테두리/배경 ID(CharShapeBorderFill ID) 참조 값 (5.0.2.1 이상)
 
 ``` swift
-var borderFillId: UInt16?
+public var borderFillId: UInt16?
 ```
 
 ### `strikethroughColor`
@@ -127,5 +131,5 @@ var borderFillId: UInt16?
 취소선 색 (5.0.3.0 이상)
 
 ``` swift
-var strikethroughColor: HwpColor?
+public var strikethroughColor: HwpColor?
 ```

@@ -1,19 +1,23 @@
 # HwpTable
 
 ``` swift
-public struct HwpTable
+public struct HwpTable 
 ```
+
+## Inheritance
+
+[`HwpFromRecordWithVersion`](./HwpFromRecordWithVersion)
 
 ## Properties
 
 ### `commonCtrlProperty`
 
 ``` swift
-var commonCtrlProperty: HwpCommonCtrlProperty
+public var commonCtrlProperty: HwpCommonCtrlProperty
 ```
 
 ### `tableProperty`
 
 ``` swift
-var tableProperty: HwpTableProperty
+public var tableProperty: HwpTableProperty
 ```

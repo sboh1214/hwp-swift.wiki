@@ -3,8 +3,12 @@
 탭 정보 (count 개수)
 
 ``` swift
-public struct HwpTabInfo
+public struct HwpTabInfo 
 ```
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -13,7 +17,7 @@ public struct HwpTabInfo
 탭의 위치
 
 ``` swift
-let location: HWPUNIT
+public let location: HWPUNIT
 ```
 
 ### `type`
@@ -21,7 +25,7 @@ let location: HWPUNIT
 탭의 종류
 
 ``` swift
-let type: UInt8
+public let type: UInt8
 ```
 
 값 설명
@@ -35,7 +39,7 @@ let type: UInt8
 채움 종류
 
 ``` swift
-let fillType: UInt8
+public let fillType: UInt8
 ```
 
 ### `reserved`
@@ -43,5 +47,5 @@ let fillType: UInt8
 8 바이트를 맞추기 위한 예약
 
 ``` swift
-let reserved: UInt16
+public let reserved: UInt16
 ```

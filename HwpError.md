@@ -1,7 +1,7 @@
 # HwpError
 
 ``` swift
-public enum HwpError
+public enum HwpError: Error 
 ```
 
 ## Inheritance
@@ -75,5 +75,5 @@ case invalidRawValueForEnum(model: Any, rawValue: Int)
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

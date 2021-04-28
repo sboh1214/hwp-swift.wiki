@@ -1,8 +1,12 @@
 # HwpGenShapeObject
 
 ``` swift
-public struct HwpGenShapeObject
+public struct HwpGenShapeObject 
 ```
+
+## Inheritance
+
+[`HwpFromRecord`](./HwpFromRecord)
 
 ## Properties
 
@@ -11,5 +15,5 @@ public struct HwpGenShapeObject
 ctrl id
 
 ``` swift
-var commonCtrlProperty: HwpCommonCtrlProperty
+public var commonCtrlProperty: HwpCommonCtrlProperty
 ```

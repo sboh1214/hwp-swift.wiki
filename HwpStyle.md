@@ -3,12 +3,16 @@
 스타일(문단 스타일)
 
 ``` swift
-public struct HwpStyle
+public struct HwpStyle 
 ```
 
 Tag ID : HWPTAG\_STYLE
 
 TODO: 끝에 문서화되지 않은 2바이트가 붙어 있음
+
+## Inheritance
+
+[`HwpFromData`](./HwpFromData)
 
 ## Properties
 
@@ -17,7 +21,7 @@ TODO: 끝에 문서화되지 않은 2바이트가 붙어 있음
 길이 (len1)
 
 ``` swift
-let length1: WORD
+public let length1: WORD
 ```
 
 ### `styleLocalName`
@@ -25,7 +29,7 @@ let length1: WORD
 로컬 스타일 이름. 한글 윈도우에서는 한글 스타일 이름
 
 ``` swift
-let styleLocalName: String
+public let styleLocalName: String
 ```
 
 ### `length2`
@@ -33,7 +37,7 @@ let styleLocalName: String
 길이 (len2)
 
 ``` swift
-let length2: WORD
+public let length2: WORD
 ```
 
 ### `styelEnglishName`
@@ -41,7 +45,7 @@ let length2: WORD
 영문 스타일 이름
 
 ``` swift
-let styelEnglishName: String
+public let styelEnglishName: String
 ```
 
 ### `property`
@@ -49,7 +53,7 @@ let styelEnglishName: String
 속성
 
 ``` swift
-let property: BYTE
+public let property: BYTE
 ```
 
 ### `nextId`
@@ -57,7 +61,7 @@ let property: BYTE
 다음 스타일 아이디 참조값
 
 ``` swift
-let nextId: BYTE
+public let nextId: BYTE
 ```
 
 ### `languageId`
@@ -65,7 +69,7 @@ let nextId: BYTE
 언어 아이디
 
 ``` swift
-let languageId: Int16
+public let languageId: Int16
 ```
 
 ### `paraShapeId`
@@ -73,7 +77,7 @@ let languageId: Int16
 문단 모양 아이디 참조값(문단 모양의 아이디 속성)
 
 ``` swift
-let paraShapeId: UInt16
+public let paraShapeId: UInt16
 ```
 
 스타일의 종류가 문단인 경우 반드시 지정해야 한다.
@@ -83,7 +87,7 @@ let paraShapeId: UInt16
 글자 모양 아이디(글자 모양의 아이디 속성)
 
 ``` swift
-let charShapeId: UInt16
+public let charShapeId: UInt16
 ```
 
 스타일의 종류가 글자인 경우 반드시 지정해야 한다.
@@ -93,5 +97,5 @@ let charShapeId: UInt16
 문서화되어있지 않음
 
 ``` swift
-let unknown: [BYTE]
+public let unknown: [BYTE]
 ```

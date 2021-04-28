@@ -1,7 +1,7 @@
 # HwpEmphasisType
 
 ``` swift
-public enum HwpEmphasisType
+public enum HwpEmphasisType: Int, HwpPrimitive 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum HwpEmphasisType
 0:​ 없음
 
 ``` swift
-case none
+case none = 0
 ```
 
 ### `filledCircle`
@@ -23,7 +23,7 @@ case none
 1:​ 검정 동그라미 강조점
 
 ``` swift
-case filledCircle
+case filledCircle = 1
 ```
 
 ### `outlinedCircle`
@@ -31,7 +31,7 @@ case filledCircle
 2:​ 속 빈 동그라미 강조점
 
 ``` swift
-case outlinedCircle
+case outlinedCircle = 2
 ```
 
 ### `caron`
@@ -39,7 +39,7 @@ case outlinedCircle
 3:​ ˇ(반대 곡절 부호)
 
 ``` swift
-case caron
+case caron = 3
 ```
 
 ### `tilde`
@@ -47,7 +47,7 @@ case caron
 4:​  ̃ (틸드)
 
 ``` swift
-case tilde
+case tilde = 4
 ```
 
 ### `interpunct`
@@ -55,7 +55,7 @@ case tilde
 5:​ ・ (가운뎃점)
 
 ``` swift
-case interpunct
+case interpunct = 5
 ```
 
 ### `colon`
@@ -63,5 +63,5 @@ case interpunct
 6:​ :​ (쌍점)
 
 ``` swift
-case colon
+case colon = 6
 ```
